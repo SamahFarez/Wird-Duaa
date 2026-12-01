@@ -1,0 +1,14 @@
+{
+  "appId": "com.wirddaily.app",
+  "appName": "Wird",
+  "webDir": "www",
+  "android": {
+    "adjustMarginsForEdgeToEdge": "auto"
+  },
+  "plugins": {
+    "LocalNotifications": {
+      "smallIcon": "ic_stat_notify",
+      "iconColor": "#4E6B57"
+    }
+  }
+}
