@@ -15,3 +15,6 @@ Download it from the run's **Artifacts**.
 
 ## Update the app
 Replace `www/index.html` and commit. The build runs again by itself.
+Every build is signed with the same key and gets a higher version number,
+so the new APK installs over the old one: no need to uninstall.
+The build stops with "WRONG SIGNING KEY" if the key is ever different.
