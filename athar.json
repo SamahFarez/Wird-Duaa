@@ -6,32 +6,32 @@
   "icon": "athar-icon.png",
   "c1": "#4E6B57",
   "c2": "#B0825A",
-  "version": "1.1",
+  "version": "1.2",
   "tagline": {
-    "en": "Your daily adhkar and duas after each prayer",
-    "fr": "Tes adhkar et duas après chaque prière",
-    "ar": "أذكارك وأدعيتك بعد كل صلاة"
+    "en": "Your daily duas after each prayer",
+    "fr": "Tes duas quotidiennes après chaque prière",
+    "ar": "أدعيتك اليومية بعد كل صلاة"
   },
   "desc": {
-    "en": "Each prayer covers one side of your life: adhkar, morning and evening adhkar, and your own duas, with a streak to stay consistent. Includes Jawami' al-Dua, times of istijaba, prayers for loved ones, and reminders based on your city's prayer times.",
-    "fr": "Chaque prière couvre un domaine de ta vie : adhkar, adhkar du matin et du soir, et tes propres duas, avec une série pour rester régulier. Avec Jawami' al-Dua, les moments d'istijaba, les duas pour tes proches et des rappels selon les horaires de ta ville.",
-    "ar": "لكل صلاة جانب من حياتك: الأذكار وأذكار الصباح والمساء وأدعيتك الخاصة، مع سلسلة تعينك على المداومة. فيه جوامع الدعاء وأوقات الإجابة والدعاء للأحبة، وتذكيرات حسب مواقيت مدينتك."
+    "en": "Your favorite duas after each prayer, sorted by topic, with Jawami' al-Dua, times of istijaba and prayers for your loved ones. Reminders follow your city's prayer times, and a streak helps you stay consistent.",
+    "fr": "Tes duas favorites après chaque prière, classées par thème, avec les Jawami' al-Dua, les moments d'istijaba et les duas pour tes proches. Les rappels suivent les horaires de ta ville, et une série t'aide à rester régulier.",
+    "ar": "أدعيتك المفضلة بعد كل صلاة مرتّبة حسب الموضوع، مع جوامع الدعاء وأوقات الإجابة والدعاء للأحبة. التذكيرات تتبع مواقيت مدينتك، وسلسلة الأيام تعينك على المداومة."
   },
   "changes": {
     "en": [
-      "Prayer times calculated for your city, no internet needed",
-      "Short, calm notifications with the Wird logo",
-      "26 Jawami' al-Dua and a Short / Full switch"
+      "Duas only: favorites with ♥, sorted by topic",
+      "Undo after every tap, and Uncheck all",
+      "New home screen, livelier colors, prayers for Palestine and Sudan"
     ],
     "fr": [
-      "Horaires de prière calculés pour ta ville, sans internet",
-      "Notifications courtes et discrètes avec le logo Wird",
-      "26 Jawami' al-Dua et un choix Court / Complet"
+      "Que des duas : favorites avec ♥, classées par thème",
+      "Annuler après chaque appui, et Tout décocher",
+      "Nouvel accueil, couleurs plus vives, duas pour la Palestine et le Soudan"
     ],
     "ar": [
-      "مواقيت الصلاة محسوبة لمدينتك دون إنترنت",
-      "إشعارات قصيرة وهادئة بشعار ورد",
-      "٢٦ من جوامع الدعاء مع خيار مختصر / كامل"
+      "أدعية فقط: المفضلة بـ ♥ مرتّبة حسب الموضوع",
+      "تراجع بعد كل لمسة، وإلغاء تحديد الكل",
+      "واجهة جديدة وألوان أزهى، ودعاء لفلسطين والسودان"
     ]
   }
 }

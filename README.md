@@ -1,6 +1,6 @@
 # Wird · وِرْد
 
-Daily adhkar and duas after each prayer, in English, French and Arabic.
+Your daily duas after each prayer, in English, French and Arabic.
 
 ## Build
 GitHub Actions builds the APK on every push to `main` (workflow: `.github/workflows/build.yml`).
@@ -15,6 +15,9 @@ Download it from the run's **Artifacts**.
 
 ## Update the app
 Replace `www/index.html` and commit. The build runs again by itself.
-Every build is signed with the same key and gets a higher version number,
+Every build is signed with the same key and its version number is the GitHub run number,
 so the new APK installs over the old one: no need to uninstall.
 The build stops with "WRONG SIGNING KEY" if the key is ever different.
+
+## Athar
+`athar.json` and `athar-icon.png` list the app in Athar. Each build publishes a GitHub Release `v<run number>` with the APK. The repository must be public.

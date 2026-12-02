@@ -34,11 +34,9 @@ fs.writeFileSync(mf, m);
 // 4. Version code grows with every GitHub build, and the same signing key every time
 const bg = path.join(app, "build.gradle");
 let g = fs.readFileSync(bg, "utf8");
-// versionCode = minutes since 1 Jan 2026: always higher than the previous build,
-// even if the GitHub repository is recreated, so Android installs it as an update.
-const code = Math.floor((Date.now() - Date.UTC(2026, 0, 1)) / 60000);
-const run = process.env.GITHUB_RUN_NUMBER || "0";
-g = g.replace(/versionCode\s+\d+/, "versionCode " + code).replace(/versionName\s+"[^"]*"/, `versionName "1.${run}"`);
+// versionCode = GitHub run number (Athar compares it with the release tag v<number>)
+const code = parseInt(process.env.GITHUB_RUN_NUMBER || "1", 10);
+g = g.replace(/versionCode\s+\d+/, "versionCode " + code).replace(/versionName\s+"[^"]*"/, `versionName "1.1.${code}"`);
 if (!g.includes("fixedKey")) {
   g += `
 android {

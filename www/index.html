@@ -3,25 +3,25 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1">
-<meta name="theme-color" content="#F4F0E8">
+<meta name="theme-color" content="#F5F3EE">
 <title>Wird — Daily Duas & Adhkar</title>
 <style>
 :root{
-  --hero:var(--accent);--hero-ink:#FBF8F1;--hero-btn:#FBF8F1;--hero-btn-ink:#4E6B57;
-  --bg:#F4F0E8;--surface:#FFFDF8;--surface2:#ECE6DA;--ink:#23271F;--mut:#7C7A70;--line:#E3DCCD;
-  --accent:#4E6B57;--accent-soft:rgba(78,107,87,.09);--on-accent:#FBF8F1;--accent2:#B0825A;--accent2-soft:rgba(176,130,90,.12);
-  --shadow:0 1px 2px rgba(35,39,31,.04),0 6px 20px rgba(35,39,31,.05);
+  --hero:linear-gradient(135deg,#0B5A43 0%,#0F7354 55%,#169068 100%);--hero-ink:#FFFFFF;--hero-btn:#FFFFFF;--hero-btn-ink:#0B5A43;
+  --bg:#F5F3EE;--surface:#FFFFFF;--surface2:#EEF2EE;--ink:#13201A;--mut:#68736C;--line:#E3E7E1;
+  --accent:#0F6B4F;--accent-soft:rgba(15,107,79,.09);--on-accent:#FFFFFF;--accent2:#C8893C;--accent2-soft:rgba(200,137,60,.13);
+  --shadow:0 1px 2px rgba(19,32,26,.04),0 8px 24px rgba(19,32,26,.06);
   --serif:"Iowan Old Style","Palatino Linotype","Palatino","Book Antiqua","Georgia",serif;
   --ar:"Noto Naskh Arabic","Amiri","Traditional Arabic","Scheherazade New","Geeza Pro","Arial",serif;
   --sat:env(safe-area-inset-top,0px);--sab:env(safe-area-inset-bottom,0px);
 }
 [data-theme="dark"]{
-  --bg:#1D2622;--surface:#25302B;--surface2:#2F3B35;--ink:#F3EDE1;--mut:#AEB3A5;--line:#36433C;
-  --accent:#E2C08A;--accent-soft:rgba(226,192,138,.13);--on-accent:#1D2622;--accent2:#E9B98C;--accent2-soft:rgba(233,185,140,.15);
-  --shadow:0 2px 10px rgba(0,0,0,.18);
-  --hero:linear-gradient(150deg,#3E6250 0%,#2C4A3C 55%,#263F34 100%);--hero-ink:#F6F0E2;--hero-btn:#E2C08A;--hero-btn-ink:#1D2622;
+  --bg:#0F1915;--surface:#17241F;--surface2:#1F2F28;--ink:#F2EFE7;--mut:#9AA89F;--line:#263A32;
+  --accent:#E8B866;--accent-soft:rgba(232,184,102,.13);--on-accent:#0F1915;--accent2:#F0A868;--accent2-soft:rgba(240,168,104,.14);
+  --shadow:0 2px 12px rgba(0,0,0,.25);
+  --hero:linear-gradient(135deg,#0D4A39 0%,#11634B 55%,#178060 100%);--hero-ink:#FFFFFF;--hero-btn:#E8B866;--hero-btn-ink:#0F1915;
 }
-[data-theme="dark"] body{background:radial-gradient(120% 60% at 50% -10%,#2C3B33 0%,var(--bg) 60%) fixed}
+[data-theme="dark"] body{background:radial-gradient(120% 60% at 50% -10%,#173A2E 0%,var(--bg) 60%) fixed}
 [data-theme="dark"] .pr .ico,[data-theme="dark"] .row .ico{color:var(--accent)}
 [data-theme="dark"] .chip.on{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -201,8 +201,8 @@ a.btn{text-decoration:none}
 @keyframes fade{from{opacity:0;transform:translateY(6px)}}
 
 /* ---------- living background ---------- */
-:root{--star:#B07A45;--star-o:.95;--leaf:#5F8A68;--leaf-o:.5;--orb1:rgba(78,107,87,.20);--orb2:rgba(196,140,80,.20);--lg1:#C9A56E;--lg2:#B0825A;--lg3:#4E6B57}
-[data-theme="dark"]{--star:#F3DDA8;--star-o:.9;--leaf:#9BB5A2;--leaf-o:.16;--orb1:rgba(110,160,130,.16);--orb2:rgba(226,192,138,.10);--lg1:#FBE7BA;--lg2:#E2B878;--lg3:#B98352}
+:root{--star:#C8893C;--star-o:.95;--leaf:#2E8B66;--leaf-o:.42;--orb1:rgba(22,144,104,.16);--orb2:rgba(200,137,60,.16);--lg1:#DDA650;--lg2:#B9772F;--lg3:#0F6B4F}
+[data-theme="dark"]{--star:#F3D9A0;--star-o:.9;--leaf:#5FBF94;--leaf-o:.18;--orb1:rgba(23,128,96,.22);--orb2:rgba(232,184,102,.10);--lg1:#FBE7BA;--lg2:#E8B866;--lg3:#C98B45}
 #fx{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
 .app{position:relative;z-index:1}
 #fx .orb{position:absolute;width:70vmax;height:70vmax;border-radius:50%;animation:orb 26s ease-in-out infinite alternate}
@@ -245,7 +245,7 @@ body.nofx #fx{display:none}
 [dir="rtl"] .quote small{direction:rtl;font-family:var(--ar);font-style:normal}
 [dir="rtl"] .brand{flex-direction:row}
 [dir="rtl"] .tm{direction:ltr}
-[dir="rtl"] .nav .in{direction:ltr}
+
 
 /* celebration burst */
 .burst{position:fixed;left:50%;top:45%;z-index:80;pointer-events:none}
@@ -264,6 +264,114 @@ body.nofx #fx{display:none}
 .tmv{font-variant-numeric:tabular-nums;font-weight:600;color:var(--accent);font-size:15px;padding:0 6px}
 .clist{max-height:46vh;overflow:auto;margin-top:6px}
 .lenseg button{min-height:36px;padding:7px 4px;font-size:13px}
+
+.pr.missed .ico{color:#B4534A;background:rgba(180,83,74,.08)}
+.miss{font-size:12px;font-weight:650;color:#B4534A;background:rgba(180,83,74,.10);border-radius:999px;padding:4px 10px;margin-inline-end:4px;white-space:nowrap}
+
+/* home: prayer timeline + smart cards */
+.tline{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-top:10px}
+.tl{display:flex;flex-direction:column;align-items:center;gap:3px;padding:10px 2px 8px;border-radius:16px;background:var(--surface);border:1px solid var(--line);font-size:12px;color:var(--mut)}
+.tl b{font-size:12.5px;color:var(--ink);font-weight:600}.tl small{font-size:11px;font-variant-numeric:tabular-nums}
+.tli{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--surface2);color:var(--accent)}
+.tl.done .tli{background:var(--accent);color:var(--on-accent)}
+.tl.missed .tli{background:rgba(180,83,74,.12);color:#B4534A}.tl.missed b{color:#B4534A}
+.tl.cur{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent) inset}
+.jw.gold{background:var(--accent);color:var(--on-accent)}.jw.gold small,.jw.gold>.ic{color:var(--on-accent);opacity:.85}.jw.gold .ico{color:var(--accent)}
+[dir="rtl"] .tl b{font-family:var(--ar)}
+
+.pal{position:relative;overflow:hidden;display:flex;gap:12px;align-items:flex-start;border-radius:22px;padding:16px 16px 18px;padding-inline-start:30px;margin-bottom:10px;color:#F6F1E7;
+  background:radial-gradient(120% 140% at 100% 0%,rgba(20,153,84,.55) 0%,rgba(20,153,84,0) 55%),radial-gradient(90% 120% at 0% 100%,rgba(210,16,52,.28) 0%,rgba(210,16,52,0) 60%),linear-gradient(150deg,#1b1b1b 0%,#16231c 70%,#0f3324 100%);box-shadow:0 6px 22px rgba(0,0,0,.18)}
+.pal::before{content:"";position:absolute;top:0;bottom:0;inset-inline-start:0;width:16px;background:#D21034;clip-path:polygon(0 0,100% 50%,0 100%)}
+[dir="rtl"] .pal::before{clip-path:polygon(100% 0,0 50%,100% 100%)}
+.pal::after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;background:linear-gradient(90deg,#111 0 25%,#F4F1EA 25% 50%,#149954 50% 75%,#D21034 75%)}
+.pal .t{flex:1;min-width:0}.pal b{display:block;font-size:15px;color:#fff}
+.pal .kick{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:rgba(246,241,231,.65);margin-bottom:3px}
+[dir="rtl"] .pal .kick{letter-spacing:0}
+.pal .check{background:transparent;border-color:rgba(255,255,255,.55)}
+.pal .check.on{background:#149954;border-color:#149954;color:#fff}
+.pal.on{box-shadow:0 0 0 2px #149954 inset,0 6px 22px rgba(0,0,0,.18)}
+.pal .pdu{font-family:var(--ar);font-size:16px;line-height:1.8;margin-top:6px;color:#F6F1E7;text-align:right;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;cursor:pointer}
+.pal .pdu.open{-webkit-line-clamp:unset;display:block}
+.pal .more{font-size:12px;color:#8FD9B0;margin-top:2px}
+
+.mini.fav.on{color:#C2554A}
+/* header streak pill */
+.spill{display:flex;align-items:center;gap:5px;height:44px;padding:0 14px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--accent2);flex:none}
+.spill b{color:var(--ink);font-size:15px}
+/* tiles */
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.tile{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:6px;text-align:start;padding:14px;border-radius:18px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);min-height:108px}
+.tile .ico{width:36px;height:36px;border-radius:50%;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center}
+.tile .ini{font-family:var(--serif);font-size:14px;color:var(--accent2)}
+.tile b{font-size:14px;line-height:1.3}.tile small{font-size:12px;color:var(--mut);line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.tdone{position:absolute;top:12px;inset-inline-end:12px;width:22px;height:22px;border-radius:50%;background:var(--accent);color:var(--on-accent);display:grid;place-items:center}
+.jw.gold{margin-top:10px}
+/* palestine card states */
+.pal .prow{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:8px}
+.pal .pmore{font-size:12px;color:#8FD9B0}
+.pal .pdone{display:flex;align-items:center;gap:6px;background:#149954;color:#fff;border-radius:999px;padding:8px 14px;font-size:13px;font-weight:650}
+.pal.done{width:100%;padding:10px 14px;padding-inline-start:28px;align-items:center;text-align:start;border:0}
+.pal.done b{font-size:14px}.pal.done small{display:block;font-size:12px;color:rgba(246,241,231,.7)}
+.pal.done>.ic{color:#8FD9B0}
+.pal.done .kick{margin-bottom:1px}
+
+/* modern main card */
+.hero2{position:relative;overflow:hidden;border-radius:26px;padding:18px 18px 16px;margin-top:4px;color:var(--hero-ink);
+  background:radial-gradient(120% 90% at 100% 0%,rgba(255,255,255,.16) 0%,rgba(255,255,255,0) 55%),var(--hero);box-shadow:0 10px 30px rgba(46,70,55,.25)}
+.hero2 .arch{position:absolute;inset-inline-end:-40px;top:-20px;opacity:.12;pointer-events:none}
+[dir="rtl"] .hero2 .arch{transform:scaleX(-1)}
+.hero2 .tw{position:absolute;color:var(--hero-btn);animation:tw 4s ease-in-out infinite}
+.htop{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.hpill{display:inline-flex;align-items:center;gap:7px;font-size:12px;font-weight:650;letter-spacing:.04em;background:rgba(255,255,255,.16);border-radius:999px;padding:6px 12px}
+.pulse{width:8px;height:8px;border-radius:50%;background:#8FE3B5;box-shadow:0 0 0 0 rgba(143,227,181,.7);animation:pls 1.8s infinite}
+@keyframes pls{70%{box-shadow:0 0 0 8px rgba(143,227,181,0)}100%{box-shadow:0 0 0 0 rgba(143,227,181,0)}}
+.hnext{font-size:12.5px;opacity:.8;font-variant-numeric:tabular-nums}
+.hname{font-family:var(--serif);font-size:38px;line-height:1.1;margin:14px 0 4px;display:flex;align-items:baseline;gap:10px}
+.hname .ar{font-family:var(--ar);font-size:24px;opacity:.8}
+[dir="rtl"] .hname{font-family:var(--ar);font-weight:700}
+.hsub{display:flex;align-items:center;gap:6px;font-size:13px;opacity:.85;font-variant-numeric:tabular-nums}
+.hsteps{display:flex;align-items:center;gap:6px;margin:16px 0 14px;flex-wrap:wrap}
+.hst{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;padding:6px 10px;border-radius:999px;background:rgba(255,255,255,.12)}
+.hst b{font-size:11px;opacity:.85;font-variant-numeric:tabular-nums}
+.hst.part{background:rgba(255,255,255,.2)}
+.hst.ok{background:var(--hero-btn);color:var(--hero-btn-ink);font-weight:600}
+.hsep{width:10px;height:1.5px;background:rgba(255,255,255,.35);border-radius:2px}
+.hero2 .go{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;background:var(--hero-btn);color:var(--hero-btn-ink);font-weight:650;border-radius:16px;padding:13px;font-size:15.5px}
+/* palestine: circle check, fades away */
+.pal .check{margin-top:2px}
+.pal .pmore{display:block;font-size:12px;color:#8FD9B0;margin-top:4px}
+.pal.bye{animation:bye .6s forwards}
+@keyframes bye{to{opacity:0;transform:scale(.96);max-height:0;margin:0;padding-top:0;padding-bottom:0}}
+.mini.on2{color:var(--accent);background:var(--accent-soft)}
+
+.topbar{display:flex;padding:12px 2px 0}
+.fab{position:fixed;inset-inline-end:max(18px,calc(50vw - 242px));bottom:calc(var(--sab) + 86px);z-index:25;width:58px;height:58px;border-radius:20px;background:var(--accent);color:var(--on-accent);display:grid;place-items:center;box-shadow:0 10px 24px rgba(46,70,55,.35);animation:up .25s}
+.fab.high{bottom:calc(var(--sab) + 92px)}
+.fab:active{transform:scale(.94)}
+
+/* compact main card */
+.hero3{position:relative;overflow:hidden;border-radius:24px;padding:14px 14px 12px;margin-top:2px;color:var(--hero-ink);cursor:pointer;
+  background:radial-gradient(90% 120% at 100% 0%,rgba(232,184,102,.28) 0%,rgba(232,184,102,0) 50%),var(--hero);box-shadow:0 12px 28px rgba(11,90,67,.28)}
+.hero3 .arch{position:absolute;inset-inline-end:-50px;top:-30px;opacity:.1;pointer-events:none;width:170px;height:200px}
+[dir="rtl"] .hero3 .arch{transform:scaleX(-1)}
+.hrow{display:flex;align-items:center;gap:12px;position:relative}
+.hring{position:relative;width:60px;height:60px;flex:none;display:grid;place-items:center}
+.hring svg.rg{position:absolute;inset:0}
+.hring .rg .bg{stroke:rgba(255,255,255,.18)}.hring .rg .fg{stroke:var(--hero-btn)}
+.hmain{flex:1;min-width:0}
+.hk{display:flex;align-items:center;gap:6px;font-size:11.5px;font-weight:650;letter-spacing:.05em;text-transform:uppercase;opacity:.92}
+[dir="rtl"] .hk{letter-spacing:0}
+.hero3 .hname{font-size:30px;margin:2px 0 1px;line-height:1.1}
+.hero3 .hname .ar{font-size:19px}
+.hmini{font-size:12.5px;opacity:.82;font-variant-numeric:tabular-nums;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hgo{width:50px;height:50px;border-radius:50%;background:var(--hero-btn);color:var(--hero-btn-ink);display:grid;place-items:center;flex:none;box-shadow:0 6px 16px rgba(0,0,0,.18)}
+.hbar{display:flex;gap:6px;margin-top:12px;position:relative}
+.hseg{flex:1;min-width:0}
+.hseg i{display:block;height:4px;border-radius:4px;background:rgba(255,255,255,.2);overflow:hidden}
+.hseg i u{display:block;height:100%;background:var(--hero-btn);border-radius:4px;text-decoration:none}
+.hseg span{display:flex;justify-content:space-between;gap:4px;font-size:11px;opacity:.85;margin-top:5px;white-space:nowrap}
+.hseg span b{font-weight:600;font-variant-numeric:tabular-nums;opacity:.8}
+.toast.ut{display:flex;align-items:center;gap:14px;text-align:start;padding:8px 8px 8px 16px}.toast.ut button{display:flex;align-items:center;gap:6px;background:none;border:0;color:var(--accent2);font:inherit;font-weight:700;padding:8px 10px;border-radius:10px;min-height:40px}[dir=rtl] .toast.ut{padding:8px 16px 8px 8px}
 </style>
 </head>
 <body>
@@ -765,6 +873,7 @@ function exT(e,f){if(LANG==="ar"&&AR_EX[e.k]&&AR_EX[e.k][f])return AR_EX[e.k][f]
 function themeT(k){var th=S.themes[k],d=DEF_THEMES[k];if(th.t===d.t){if(LANG==="fr")return FR_THEMES[k][0];if(LANG==="ar")return AR_THEMES[k][0]}return th.t}
 function themeS(k){var th=S.themes[k],d=DEF_THEMES[k];if(th.s===d.s){if(LANG==="fr")return FR_THEMES[k][1];if(LANG==="ar")return AR_THEMES[k][1]}return th.s||""}
 function noteOf(d){
+  if(d.disc&&!d.note){var x=DISCOVER.filter(function(q){return q.id===d.disc})[0];if(x)return discMeaning(x)}
   if(d.lib){var it=libItem(d.lib);if(it){if(LANG==="ar")return (LIB_AR[it.id]?LIB_AR[it.id]+" ":"")+"("+srcT(it.r)+")";return libMeaning(it,LANG)+" ("+it.r+")"}}
   if(LANG!=="en"){for(var i=0;i<SEED_DUAS.length;i++)if(SEED_DUAS[i].text===d.text&&SEED_DUAS[i].note===d.note)return LANG==="fr"?FR_SEED[i]:AR_SEED[i]}
   return d.note;
@@ -861,7 +970,7 @@ var FR_UI={
 "Ease in hardship":"Facilité dans l'épreuve","Righteous children":"Des enfants pieux","Protection":"Protection","Forgiveness & mercy":"Pardon & miséricorde","Jannah al-Firdaws":"Jannah al-Firdaws",
 "Duas":"Duas","Continue":"Continuer","Next wird":"Prochain wird","Begin":"Commencer","I made my duas today":"J'ai fait mes duas aujourd'hui","Done for today":"Fait pour aujourd'hui",
 "Reset today":"Réinitialiser","I prayed for all of them":"J'ai prié pour tous","{n} duas added":"{n} duas ajoutées","Dua added":"Dua ajoutée",
-"Living background":"Fond animé","Twinkling stars and drifting leaves":"Étoiles scintillantes et feuilles qui flottent","Adhkar":"Adhkar","Sabah":"Sabah","Masaa":"Masaa","Nawm":"Nawm","Duha":"Duha","Tahajjud":"Tahajjud","Don't know what to say?":"Tu ne sais pas quoi dire ?","Jawami' al-Dua · everything in a few minutes":"Jawami' al-Dua · tout le bien en quelques minutes","Text size":"Taille du texte","Small":"Petit","Normal":"Normal","Large":"Grand","Short":"Court","Full":"Complet","Morning protection":"Protection du matin","Evening protection":"Protection du soir","Before you sleep":"Avant de dormir","Time for Duha":"C'est l'heure du Duha","Allah answers those who call":"Allah exauce ceux qui L'invoquent","Your priority duas":"Tes duas prioritaires","Before iftar":"Avant l'iftar","The fasting person's dua":"La dua du jeûneur","Adhan · istijaba":"Adhan · istijaba","Adhkar + {n} duas":"Adhkar + {n} duas","{p} adhan · istijaba":"Adhan {p} · istijaba","Prayer times":"Horaires de prière","Choose your city: the app calculates adhan, iqama, the last third of the night, Duha and the Friday hour. No internet needed.":"Choisis ta ville : l'app calcule l'adhan, l'iqama, le dernier tiers de la nuit, le Duha et l'heure du vendredi. Sans internet.","Choose my city":"Choisir ma ville","Tap to change city":"Appuie pour changer de ville","Calculation method":"Méthode de calcul","Asr: Hanafi":"Asr : hanafite","Asr: standard":"Asr : standard","Sunrise":"Lever","Last third":"Dernier tiers","Iqama · minutes after adhan":"Iqama · minutes après l'adhan","Saved":"Enregistré","Prayer times for {c}":"Horaires pour {c}","Your city":"Ta ville","Use my location":"Utiliser ma position","Or search":"Ou cherche","Not in the list? Use my location.":"Pas dans la liste ? Utilise ta position.","Location is not available":"Position indisponible","Locating…":"Localisation…","My location":"Ma position","Location refused. Choose your city in the list.":"Position refusée. Choisis ta ville dans la liste.","Use the method of your local mosque. The app picks one from your country.":"Choisis la méthode de ta mosquée. L'app en propose une selon ton pays.","Standard":"Standard","Times follow your city every day: after the iqama for each prayer.":"Les horaires suivent ta ville chaque jour : après l'iqama de chaque prière.","Open the app at least once a week so the reminders stay planned.":"Ouvre l'app au moins une fois par semaine pour que les rappels restent programmés.","from {a} to {b}":"de {a} à {b}","from {a} until Fajr":"de {a} jusqu'au Fajr","day streak":"jour de série","days streak":"jours de série"
+"Living background":"Fond animé","Twinkling stars and drifting leaves":"Étoiles scintillantes et feuilles qui flottent","Adhkar":"Adhkar","Sabah":"Sabah","Masaa":"Masaa","Nawm":"Nawm","Duha":"Duha","Tahajjud":"Tahajjud","Don't know what to say?":"Tu ne sais pas quoi dire ?","Jawami' al-Dua · everything in a few minutes":"Jawami' al-Dua · tout le bien en quelques minutes","Text size":"Taille du texte","Small":"Petit","Normal":"Normal","Large":"Grand","Short":"Court","Full":"Complet","Morning protection":"Protection du matin","Evening protection":"Protection du soir","Before you sleep":"Avant de dormir","Time for Duha":"C'est l'heure du Duha","Allah answers those who call":"Allah exauce ceux qui L'invoquent","Your priority duas":"Tes duas prioritaires","Before iftar":"Avant l'iftar","The fasting person's dua":"La dua du jeûneur","Adhan · istijaba":"Adhan · istijaba","Adhkar + {n} duas":"Adhkar + {n} duas","{p} adhan · istijaba":"Adhan {p} · istijaba","Prayer times":"Horaires de prière","Choose your city: the app calculates adhan, iqama, the last third of the night, Duha and the Friday hour. No internet needed.":"Choisis ta ville : l'app calcule l'adhan, l'iqama, le dernier tiers de la nuit, le Duha et l'heure du vendredi. Sans internet.","Choose my city":"Choisir ma ville","Tap to change city":"Appuie pour changer de ville","Calculation method":"Méthode de calcul","Asr: Hanafi":"Asr : hanafite","Asr: standard":"Asr : standard","Sunrise":"Lever","Last third":"Dernier tiers","Iqama · minutes after adhan":"Iqama · minutes après l'adhan","Saved":"Enregistré","Prayer times for {c}":"Horaires pour {c}","Your city":"Ta ville","Use my location":"Utiliser ma position","Or search":"Ou cherche","Not in the list? Use my location.":"Pas dans la liste ? Utilise ta position.","Location is not available":"Position indisponible","Locating…":"Localisation…","My location":"Ma position","Location refused. Choose your city in the list.":"Position refusée. Choisis ta ville dans la liste.","Use the method of your local mosque. The app picks one from your country.":"Choisis la méthode de ta mosquée. L'app en propose une selon ton pays.","Standard":"Standard","Times follow your city every day: after the iqama for each prayer.":"Les horaires suivent ta ville chaque jour : après l'iqama de chaque prière.","Open the app at least once a week so the reminders stay planned.":"Ouvre l'app au moins une fois par semaine pour que les rappels restent programmés.","from {a} to {b}":"de {a} à {b}","from {a} until Fajr":"de {a} jusqu'au Fajr","Now":"Maintenant","Next · at {t}":"Ensuite · à {t}","Tomorrow, Fajr at {t}":"Demain, Fajr à {t}","Missed":"Manquée","Your duas for these moments":"Tes duas pour ces moments","Your own list, private to your phone. Make these duas when you reach one of these moments.":"Ta propre liste, privée, sur ton téléphone. Fais ces duas quand tu atteins l'un de ces moments.","Assalamu alaykum! I'd love to include you in my duas.":"Assalamu alaykum ! J'aimerais t'inclure dans mes duas.","Reply with up to 3 numbers and, if you like, a few words:":"Réponds avec jusqu'à 3 numéros et, si tu veux, quelques mots :","Send this message on WhatsApp. They reply with up to 3 numbers and a few words. Then tap Add a request, write their name and paste their reply.":"Envoie ce message sur WhatsApp. On te répond avec jusqu'à 3 numéros et quelques mots. Ensuite, appuie sur Ajouter une demande, écris le prénom et colle la réponse.","Your name · optional":"Ton prénom · facultatif","The message":"Le message","Their reply":"Sa réponse","e.g. 2, 5 and my exam on Friday":"ex. 2, 5 et mon examen vendredi","Back up my data":"Sauvegarder mes données","Copy a code to keep your duas and people safe":"Copie un code pour garder tes duas et tes proches","Restore a backup":"Restaurer une sauvegarde","Copy this code and keep it somewhere safe (for example in a message to yourself). It contains all your duas, people and settings.":"Copie ce code et garde-le en lieu sûr (par exemple dans un message à toi-même). Il contient toutes tes duas, tes proches et tes réglages.","Copy":"Copier","Backup copied":"Sauvegarde copiée","Paste your backup code. It replaces everything currently in the app.":"Colle ton code de sauvegarde. Il remplace tout ce qui est dans l'app.","Restore":"Restaurer","Backup restored":"Sauvegarde restaurée","This code is not a valid backup":"Ce code n'est pas une sauvegarde valide","Now · between the adhan and the iqama of {p}":"Maintenant · entre l'adhan et l'iqama de {p}","Now · the last third of the night":"Maintenant · le dernier tiers de la nuit","Now · the answered hour of Friday":"Maintenant · l'heure exaucée du vendredi","Your duas are answered now: open your list":"Tes duas sont exaucées maintenant : ouvre ta liste","Pray for {n} today":"Prie pour {n} aujourd'hui","Bi dhahr al-ghayb, the angel says: and the same for you":"En son absence, l'ange dit : et la même chose pour toi","Dua of the day":"Dua du jour","Already in your duas":"Déjà dans tes duas","The moments":"Les moments","My duas":"Mes duas","Send a short message. They reply with numbers.":"Envoie un court message. On te répond avec des numéros.","Write their name and paste their reply.":"Écris le prénom et colle la réponse.","What are the 2 or 3 things you want most? Write them as a dua, one per line, so I can say it exactly as you wrote it. For example:":"Quelles sont les 2 ou 3 choses que tu souhaites le plus ? Écris-les sous forme de dua, une par ligne, pour que je la dise telle que tu l'as écrite. Par exemple :","O Allah, grant me success in my exams":"Ô Allah, accorde-moi la réussite à mes examens","Send this message on WhatsApp. They reply with 2 or 3 duas, written their way. Then tap Add a request, write their name and paste their reply.":"Envoie ce message sur WhatsApp. On te répond avec 2 ou 3 duas, écrites à sa façon. Ensuite, appuie sur Ajouter une demande, écris le prénom et colle la réponse.","Paste their duas here…":"Colle ses duas ici…","Send a short message. They reply with their duas.":"Envoie un court message. On te répond avec ses duas.","Pray for Palestine and Sudan":"Prie pour la Palestine et le Soudan","I prayed for them today":"J'ai prié pour eux aujourd'hui","Palestine · Sudan":"Palestine · Soudan","Every evening":"Chaque soir","A dua for them":"Une dua pour eux","Read the whole dua":"Lire toute la dua","Discover duas":"Découvrir des duas","Beautiful duas to make your own":"De belles duas à faire tiennes","Tap the heart to add a dua to your daily favorites, or + to add it after a prayer.":"Appuie sur le cœur pour ajouter une dua à tes favorites du jour, ou sur + pour l'ajouter après une prière.","Add all to my favorites":"Tout ajouter à mes favorites","Removed from favorites":"Retirée des favorites","Added to your daily favorites":"Ajoutée à tes favorites du jour","{d} of {n} today":"{d} sur {n} aujourd'hui","Pick your daily favorites":"Choisis tes favorites du jour","best {b}":"record {b}","Finish all five prayers' wird to keep your streak alive.":"Termine le wird des cinq prières pour garder ta série.","Everyone prayed for today":"Prié pour tous aujourd'hui","Amin, Allahumma amin":"Amin, Allahumma amin","May Allah accept it and relieve them":"Qu'Allah l'accepte et les soulage","Amin. May Allah accept it.":"Amin. Qu'Allah l'accepte.","Ummah":"Oumma","Other":"Autres","{n} duas · {f} favorites":"{n} duas · {f} favorites","Discover":"Découvrir","Your ♡ favorites are the duas you make after each prayer.":"Tes ♡ favorites sont les duas que tu fais après chaque prière.","Favorites":"Favorites","Tap ♡ on a dua to make it after each prayer.":"Appuie sur ♡ sur une dua pour la faire après chaque prière.","Selection":"Sélection","♡ adds it to your favorites · + adds it to your duas":"♡ l'ajoute à tes favorites · + l'ajoute à tes duas","Added to your favorites":"Ajoutée à tes favorites","Favorite":"Favorite","Make it after each prayer":"La faire après chaque prière","Topic":"Thème","Next":"Ensuite","{p} in {t}":"{p} dans {t}","in {t}":"dans {t}","{h} h {m}":"{h} h {m}","{m} min":"{m} min","My favorite duas":"Mes duas favorites","Tap each one once you have said it.":"Coche chacune une fois dite.","Choose my favorites":"Choisir mes favorites","{p} · your wird":"{p} · ton wird","Remind me":"Me le rappeler","Choose your city in Settings so these times follow the real prayer times.":"Choisis ta ville dans Réglages pour que ces moments suivent les vrais horaires.","Reminder on":"Rappel activé","Reminder off":"Rappel désactivé","day streak":"jour de série","days streak":"jours de série"
 };
 
 var AR_UI={
@@ -897,7 +1006,7 @@ var AR_UI={
 "My priority duas":"أدعيتي المهمة","Uncheck all":"إلغاء التحديد","Add the duas that matter most to you and make them at these moments.":"أضف أهم أدعيتك وادعُ بها في هذه الأوقات.",
 "Add priority duas":"إضافة أدعية مهمة","When duas are answered":"متى يُستجاب الدعاء","Adhkar & sunnah duas":"أذكار وأدعية من السنة",
 "My duas for {p}":"أدعيتي في {p}","No personal duas yet.":"لا أدعية شخصية بعد.","Your priority duas will appear here too.":"ستظهر أدعيتك المهمة هنا أيضًا.",
-"today":"اليوم","yesterday":"أمس","{n} days ago":"منذ {n} أيام","not yet":"ليس بعد","prayed {when}":"دعوت له {when}",
+"today":"اليوم","yesterday":"أمس","{n} days ago":"منذ {n} أيام","not yet":"لا يوجد","prayed {when}":"آخر دعاء: {when}",
 "After every prayer":"بعد كل صلاة","After {p}":"بعد {p}","The angel says: Amin, and the same for you":"يقول الملَك: آمين، ولك بمثل",
 "People":"الأحبة","{d} of {n} prayed for today":"{d} من {n} اليوم","Pray for those you love":"ادعُ لمن تحب",
 "Ask for requests":"اطلب أدعيتهم","Send your link. They choose what to pray for.":"أرسل رابطك، ويختارون ما تدعو لهم به.",
@@ -951,7 +1060,7 @@ var AR_UI={
 "Ease in hardship":"تيسير الكرب","Righteous children":"ذرية صالحة","Protection":"الحفظ","Forgiveness & mercy":"المغفرة والرحمة","Jannah al-Firdaws":"الفردوس الأعلى",
 "Duas":"الأدعية","Adhkar":"الأذكار","Continue":"تابع","Next wird":"الورد التالي","Begin":"ابدأ","I made my duas today":"دعوت اليوم","Done for today":"تم لهذا اليوم",
 "Reset today":"إعادة ضبط","I prayed for all of them":"دعوت لهم جميعًا","{n} duas added":"أُضيفت {n} أدعية","Dua added":"أُضيف الدعاء",
-"Taqabbal Allah":"تقبّل الله","Text size":"حجم الخط","Small":"صغير","Normal":"عادي","Large":"كبير","Short":"مختصر","Full":"كامل","Morning protection":"حفظ الصباح","Evening protection":"حفظ المساء","Before you sleep":"قبل أن تنام","Time for Duha":"حان وقت الضحى","Allah answers those who call":"الله يجيب من دعاه","Your priority duas":"أدعيتك المهمة","Before iftar":"قبل الإفطار","The fasting person's dua":"دعوة الصائم","Adhan · istijaba":"الأذان · وقت إجابة","Adhkar + {n} duas":"الأذكار و{n} أدعية","{p} adhan · istijaba":"أذان {p} · وقت إجابة","Prayer times":"مواقيت الصلاة","Choose your city: the app calculates adhan, iqama, the last third of the night, Duha and the Friday hour. No internet needed.":"اختر مدينتك: يحسب التطبيق الأذان والإقامة والثلث الأخير من الليل والضحى وساعة الجمعة، دون إنترنت.","Choose my city":"اختر مدينتي","Tap to change city":"اضغط لتغيير المدينة","Calculation method":"طريقة الحساب","Asr: Hanafi":"العصر: حنفي","Asr: standard":"العصر: الجمهور","Sunrise":"الشروق","Last third":"الثلث الأخير","Iqama · minutes after adhan":"الإقامة · دقائق بعد الأذان","Saved":"تم الحفظ","Prayer times for {c}":"مواقيت {c}","Your city":"مدينتك","Use my location":"استخدم موقعي","Or search":"أو ابحث","Not in the list? Use my location.":"ليست في القائمة؟ استخدم موقعك.","Location is not available":"الموقع غير متاح","Locating…":"جارٍ تحديد الموقع…","My location":"موقعي","Location refused. Choose your city in the list.":"رُفض الوصول للموقع. اختر مدينتك من القائمة.","Use the method of your local mosque. The app picks one from your country.":"اختر طريقة مسجدك المحلي. يقترح التطبيق طريقة حسب بلدك.","Standard":"الجمهور","Times follow your city every day: after the iqama for each prayer.":"تتبع الأوقات مدينتك كل يوم: بعد إقامة كل صلاة.","Open the app at least once a week so the reminders stay planned.":"افتح التطبيق مرة في الأسبوع على الأقل لتبقى التذكيرات مجدولة.","from {a} to {b}":"من {a} إلى {b}","from {a} until Fajr":"من {a} حتى الفجر","day streak":"يوم متتالٍ","days streak":"أيام متتالية","Living background":"خلفية حيّة","Twinkling stars and drifting leaves":"نجوم تتلألأ وأوراق تتطاير",
+"Taqabbal Allah":"تقبّل الله","Text size":"حجم الخط","Small":"صغير","Normal":"عادي","Large":"كبير","Short":"مختصر","Full":"كامل","Morning protection":"حفظ الصباح","Evening protection":"حفظ المساء","Before you sleep":"قبل أن تنام","Time for Duha":"حان وقت الضحى","Allah answers those who call":"الله يجيب من دعاه","Your priority duas":"أدعيتك المهمة","Before iftar":"قبل الإفطار","The fasting person's dua":"دعوة الصائم","Adhan · istijaba":"الأذان · وقت إجابة","Adhkar + {n} duas":"الأذكار و{n} أدعية","{p} adhan · istijaba":"أذان {p} · وقت إجابة","Prayer times":"مواقيت الصلاة","Choose your city: the app calculates adhan, iqama, the last third of the night, Duha and the Friday hour. No internet needed.":"اختر مدينتك: يحسب التطبيق الأذان والإقامة والثلث الأخير من الليل والضحى وساعة الجمعة، دون إنترنت.","Choose my city":"اختر مدينتي","Tap to change city":"اضغط لتغيير المدينة","Calculation method":"طريقة الحساب","Asr: Hanafi":"العصر: حنفي","Asr: standard":"العصر: الجمهور","Sunrise":"الشروق","Last third":"الثلث الأخير","Iqama · minutes after adhan":"الإقامة · دقائق بعد الأذان","Saved":"تم الحفظ","Prayer times for {c}":"مواقيت {c}","Your city":"مدينتك","Use my location":"استخدم موقعي","Or search":"أو ابحث","Not in the list? Use my location.":"ليست في القائمة؟ استخدم موقعك.","Location is not available":"الموقع غير متاح","Locating…":"جارٍ تحديد الموقع…","My location":"موقعي","Location refused. Choose your city in the list.":"رُفض الوصول للموقع. اختر مدينتك من القائمة.","Use the method of your local mosque. The app picks one from your country.":"اختر طريقة مسجدك المحلي. يقترح التطبيق طريقة حسب بلدك.","Standard":"الجمهور","Times follow your city every day: after the iqama for each prayer.":"تتبع الأوقات مدينتك كل يوم: بعد إقامة كل صلاة.","Open the app at least once a week so the reminders stay planned.":"افتح التطبيق مرة في الأسبوع على الأقل لتبقى التذكيرات مجدولة.","from {a} to {b}":"من {a} إلى {b}","from {a} until Fajr":"من {a} حتى الفجر","Now":"الآن","Next · at {t}":"التالية · {t}","Tomorrow, Fajr at {t}":"غدًا، الفجر {t}","Missed":"فاتت","Your duas for these moments":"أدعيتك لهذه الأوقات","Your own list, private to your phone. Make these duas when you reach one of these moments.":"قائمتك الخاصة، محفوظة في هاتفك فقط. ادعُ بها إذا أدركت وقتًا من هذه الأوقات.","Assalamu alaykum! I'd love to include you in my duas.":"السلام عليكم! أحب أن أخصّك بدعائي.","Reply with up to 3 numbers and, if you like, a few words:":"ردّ بثلاثة أرقام على الأكثر، وبكلمات قليلة إن شئت:","Send this message on WhatsApp. They reply with up to 3 numbers and a few words. Then tap Add a request, write their name and paste their reply.":"أرسل هذه الرسالة عبر واتساب. يردّون بثلاثة أرقام على الأكثر وكلمات قليلة. ثم اضغط «إضافة طلب» واكتب الاسم والصق الرد.","Your name · optional":"اسمك · اختياري","The message":"الرسالة","Their reply":"ردّه","e.g. 2, 5 and my exam on Friday":"مثلًا: 2، 5 وامتحاني يوم الجمعة","Back up my data":"نسخ احتياطي لبياناتي","Copy a code to keep your duas and people safe":"انسخ رمزًا لتحفظ أدعيتك وأحبتك","Restore a backup":"استعادة نسخة احتياطية","Copy this code and keep it somewhere safe (for example in a message to yourself). It contains all your duas, people and settings.":"انسخ هذا الرمز واحفظه في مكان آمن (مثلًا في رسالة لنفسك). يحتوي على كل أدعيتك وأحبتك وإعداداتك.","Copy":"نسخ","Backup copied":"نُسخت النسخة الاحتياطية","Paste your backup code. It replaces everything currently in the app.":"الصق رمز النسخة الاحتياطية. سيحلّ محلّ كل ما في التطبيق.","Restore":"استعادة","Backup restored":"تمت الاستعادة","This code is not a valid backup":"هذا الرمز ليس نسخة احتياطية صالحة","Now · between the adhan and the iqama of {p}":"الآن · بين أذان {p} وإقامتها","Now · the last third of the night":"الآن · الثلث الأخير من الليل","Now · the answered hour of Friday":"الآن · ساعة الإجابة يوم الجمعة","Your duas are answered now: open your list":"هذا وقت إجابة: افتح قائمتك","Pray for {n} today":"ادعُ اليوم: {n}","Bi dhahr al-ghayb, the angel says: and the same for you":"بظهر الغيب، يقول الملَك: ولك بمثل","Dua of the day":"دعاء اليوم","Already in your duas":"موجود في أدعيتك","The moments":"الأوقات","My duas":"أدعيتي","Send a short message. They reply with numbers.":"أرسل رسالة قصيرة، ويردّون بأرقام.","Write their name and paste their reply.":"اكتب الاسم والصق الرد.","What are the 2 or 3 things you want most? Write them as a dua, one per line, so I can say it exactly as you wrote it. For example:":"ما أكثر شيئين أو ثلاثة تتمناها؟ اكتبها بصيغة دعاء، كل دعاء في سطر، لأدعو بها كما كتبتها. مثلًا:","O Allah, grant me success in my exams":"اللهم وفقني في امتحاناتي","Send this message on WhatsApp. They reply with 2 or 3 duas, written their way. Then tap Add a request, write their name and paste their reply.":"أرسل هذه الرسالة عبر واتساب. يردّون بدعاءين أو ثلاثة بصيغتهم. ثم اضغط «إضافة طلب» واكتب الاسم والصق الرد.","Paste their duas here…":"الصق أدعيته هنا…","Send a short message. They reply with their duas.":"أرسل رسالة قصيرة، ويردّون بأدعيتهم.","Pray for Palestine and Sudan":"ادعُ لفلسطين والسودان","I prayed for them today":"دعوت لهم اليوم","Palestine · Sudan":"فلسطين · السودان","Every evening":"كل مساء","A dua for them":"دعاء لهم","Read the whole dua":"اقرأ الدعاء كاملًا","Discover duas":"اكتشف أدعية","Beautiful duas to make your own":"أدعية جميلة تجعلها من وردك","Tap the heart to add a dua to your daily favorites, or + to add it after a prayer.":"اضغط على القلب لإضافة الدعاء إلى مفضلتك اليومية، أو على + لإضافته بعد صلاة.","Add all to my favorites":"أضف الكل إلى مفضلتي","Removed from favorites":"أُزيل من المفضلة","Added to your daily favorites":"أُضيف إلى مفضلتك اليومية","{d} of {n} today":"{d} من {n} اليوم","Pick your daily favorites":"اختر أدعيتك المفضلة","best {b}":"الأفضل {b}","Finish all five prayers' wird to keep your streak alive.":"أتمّ ورد الصلوات الخمس لتحافظ على سلسلتك.","Everyone prayed for today":"دعوت للجميع اليوم","Amin, Allahumma amin":"آمين، اللهم آمين","May Allah accept it and relieve them":"تقبّل الله، وفرّج عنهم","Amin. May Allah accept it.":"آمين. تقبّل الله.","Ummah":"الأمة","Other":"أخرى","{n} duas · {f} favorites":"{n} دعاء · {f} في المفضلة","Discover":"اكتشف","Your ♡ favorites are the duas you make after each prayer.":"أدعيتك المفضلة ♡ هي التي تدعو بها بعد كل صلاة.","Favorites":"المفضلة","Tap ♡ on a dua to make it after each prayer.":"اضغط ♡ على دعاء لتدعو به بعد كل صلاة.","Selection":"مختارات","♡ adds it to your favorites · + adds it to your duas":"♡ يضيفه إلى المفضلة · + يضيفه إلى أدعيتك","Added to your favorites":"أُضيف إلى المفضلة","Favorite":"مفضّل","Make it after each prayer":"ادعُ به بعد كل صلاة","Topic":"الموضوع","Next":"التالية","{p} in {t}":"{p} بعد {t}","in {t}":"بعد {t}","{h} h {m}":"{h} س {m} د","{m} min":"{m} د","My favorite duas":"أدعيتي المفضلة","Tap each one once you have said it.":"علّم كل دعاء بعد أن تقوله.","Choose my favorites":"اختر أدعيتي المفضلة","{p} · your wird":"{p} · وردك","Remind me":"ذكّرني","Choose your city in Settings so these times follow the real prayer times.":"اختر مدينتك في الإعدادات لتتبع هذه الأوقات المواقيتَ الحقيقية.","Reminder on":"تم تفعيل التذكير","Reminder off":"تم إيقاف التذكير","day streak":"يوم متتالٍ","days streak":"أيام متتالية","Living background":"خلفية حيّة","Twinkling stars and drifting leaves":"نجوم تتلألأ وأوراق تتطاير",
 "Sabah":"الصباح","Masaa":"المساء","Nawm":"النوم","Duha":"الضحى","Tahajjud":"التهجد",
 "Don't know what to say?":"لا تدري بماذا تدعو؟","Jawami' al-Dua · everything in a few minutes":"جوامع الدعاء · كل الخير في دقائق"
 };
@@ -985,6 +1094,7 @@ EXTRA.push({k:"jawami",en:"Jawami' al-Dua",ar:"جوامع الدعاء",i:"spark
    {id:"jw23",n:1,src:"Al 'Imran 3:147",ar:"رَبَّنَا اغْفِرْ لَنَا ذُنُوبَنَا وَإِسْرَافَنَا فِي أَمْرِنَا وَثَبِّتْ أَقْدَامَنَا وَانصُرْنَا عَلَى الْقَوْمِ الْكَافِرِينَ",tr:"Forgive our sins and our excesses, make our feet firm and grant us victory."},
    {id:"jw24",n:1,src:"at-Tahrim 66:8",ar:"رَبَّنَا أَتْمِمْ لَنَا نُورَنَا وَاغْفِرْ لَنَا ۖ إِنَّكَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ",tr:"Our Lord, perfect our light for us and forgive us."},
    {id:"jw25",n:1,src:"Yusuf 12:101",ar:"أَنتَ وَلِيِّي فِي الدُّنْيَا وَالْآخِرَةِ ۖ تَوَفَّنِي مُسْلِمًا وَأَلْحِقْنِي بِالصَّالِحِينَ",tr:"You are my Protector in this world and the next; let me die a Muslim and join me with the righteous."},
+   {id:"jw26",n:1,src:"For those who asked you",ar:"اللَّهُمَّ اقْضِ حَاجَةَ كُلِّ مَنْ وَكَّلَنِي بِدُعَائِكَ، وَارْزُقْهُمْ مِنْ خَيْرَيِ الدُّنْيَا وَالْآخِرَةِ",tr:"O Allah, fulfil the need of everyone who entrusted me with a dua to You, and give them the good of this world and the next."},
    {id:"jw13",n:1,src:"al-Baqarah 2:127",ar:"رَبَّنَا تَقَبَّلْ مِنَّا إِنَّكَ أَنتَ السَّمِيعُ الْعَلِيمُ",tr:"Close by asking Allah to accept."}
   ]});
 FR_EX.jawami={en:"Jawami' al-Dua",sub:"Tout ce que tu pourrais demander, en quelques minutes",info:"Le Prophète ﷺ aimait les invocations concises et complètes, et délaissait les autres (Abu Dawud). Les jours de fatigue, ou quand tu ne sais pas quoi dire, ces quelques minutes couvrent tout le bien d'ici-bas et de l'au-delà."};
@@ -1006,6 +1116,7 @@ var FR_JW={jw0:"Commence comme le Prophète ﷺ l'a enseigné : loue Allah, prie
  jw22:"La gratitude pour Tes bienfaits envers moi et mes parents, des œuvres qui Te plaisent, et une descendance vertueuse.",
  jw23:"Pardonne-nous nos péchés et nos excès, affermis nos pas et donne-nous la victoire.",
  jw24:"Notre Seigneur, parfais pour nous notre lumière et pardonne-nous.",
+ jw26:"Ô Allah, exauce le besoin de chacun de ceux qui m'ont confié une dua, et accorde-leur le bien d'ici-bas et de l'au-delà.",
  jw25:"Tu es mon Protecteur ici-bas et dans l'au-delà ; fais-moi mourir musulman et joins-moi aux vertueux.",jw13:"Termine en demandant à Allah d'accepter."};
 for(var _k in FR_JW)FR_TR[_k]=FR_JW[_k];
 
@@ -1034,7 +1145,7 @@ var AR_THEMES={fajr:["الدين والآخرة","الإيمان والهداي�
 var AR_SEED=["(آل عمران ٨)","(الترمذي)","(الترمذي)","(طه ٢٥-٢٦)","(الإسراء ٢٤)","(الفرقان ٧٤)","(أبو داود، ابن ماجه)","(أبو داود)","(الحشر ١٠)","(البقرة ٢٠١)"];
 var LIB_CAT_AR={forgive:"المغفرة",guidance:"الهداية والإيمان",rizq:"الرزق والعمل",study:"الدراسة والامتحانات",health:"الصحة والشفاء",family:"الأهل والذرية",marriage:"الزواج",hardship:"الهم والكرب",protect:"الحفظ",parents:"الوالدان",deceased:"الأموات",akhirah:"الآخرة والجنة"};
 var LIB_AR={h2:"سبع مرات، للمريض",m2:"للعروسين",d1:"(لَهَا للمرأة)",a2:"دعوة ذي النون"};
-var SRC_AR={"Muslim":"مسلم","al-Bukhari":"البخاري","al-Bukhari & Muslim":"متفق عليه","Bukhari & Muslim":"متفق عليه","Abu Dawud":"أبو داود","at-Tirmidhi":"الترمذي","an-Nasa'i":"النسائي","Ibn Majah":"ابن ماجه","Ibn Hibban":"ابن حبان","al-Hakim":"الحاكم","Ahmad":"أحمد","at-Tabarani":"الطبراني","al-Adab al-Mufrad":"الأدب المفرد"};
+var SRC_AR={"Muslim":"مسلم","al-Bukhari":"البخاري","al-Bukhari & Muslim":"متفق عليه","Bukhari & Muslim":"متفق عليه","Abu Dawud":"أبو داود","at-Tirmidhi":"الترمذي","an-Nasa'i":"النسائي","Ibn Majah":"ابن ماجه","Ibn Hibban":"ابن حبان","For those who asked you":"لمن أوصاك بالدعاء","al-Hakim":"الحاكم","Ahmad":"أحمد","at-Tabarani":"الطبراني","al-Adab al-Mufrad":"الأدب المفرد"};
 var SURA_AR={"al-A'raf":"الأعراف","Al 'Imran":"آل عمران","al-Qasas":"القصص","Ta-Ha":"طه","al-Furqan":"الفرقان","Ibrahim":"إبراهيم","al-Anbiya":"الأنبياء","al-Isra":"الإسراء","al-Hashr":"الحشر","al-Kahf":"الكهف","al-Ahqaf":"الأحقاف","at-Tahrim":"التحريم","Yusuf":"يوسف","al-Baqarah":"البقرة","Ghafir":"غافر","ar-Ra'd":"الرعد","al-Qadr":"القدر"};
 function srcT(s){if(LANG!=="ar"||!s)return s;
   return s.split(/\s*[,·]\s*/).map(function(p){p=p.trim();if(SRC_AR[p])return SRC_AR[p];
@@ -1043,31 +1154,8 @@ function srcT(s){if(LANG!=="ar"||!s)return s;
     return SRC_AR[p.replace(/\s*\(.*\)$/,"")]||p}).join("، ")}
 
 /* ---------- the user's own list (added once) ---------- */
-var USER_LIST=[
- {p:"accepted",t:"قضاء الدين"},{p:"accepted",t:"الهداية"},{p:"accepted",t:"الجنة"},{p:"accepted",t:"رحمة الله على أبتي"},{p:"accepted",t:"عمرة وحج"},
- {p:"accepted",t:"زوج صالح لي"},{p:"accepted",t:"التوفيق والسداد"},{p:"accepted",t:"ختم كتاب الله حفظاً"},{p:"accepted",t:"الخشوع في الصلاة والتدبر"},
- {p:"accepted",t:"الصلاة بغير جزء عم (أي بطوال السور)"},{p:"accepted",t:"التوفيق في صلاة النوافل"},{p:"accepted",t:"أدعو الله كل يوم"},
- {p:"accepted",t:"صلاة التهجد"},{p:"accepted",t:"صلاة قيام الليل"},{p:"accepted",t:"الصلاة في وقتها"},
- {p:"fajr",t:"اللهم إني أسألك الإيمان والطمأنينة وأعوذ بك من الشك والحيرة، وأُهدي لك أتم الحمد والثناء، لا أحصي لك ثناءً كما أثنيت أنت به على نفسك"},
- {p:"fajr",t:"اللهم أشغلني بالقرآن وزيّني بزينة القرآن"},
- {p:"fajr",t:"اللهم اغفر لي واجعلني ووالدي من المكرمين"},
- {p:"fajr",t:"اللهم لا تحرمني خير ما عندك بسوء ما عندي، اللهم إن زلاتي كثيرة وخطاياي غزيرة ومعاصيّ وفيرة، لا أكف عن العصيان ولا أمتنع عن الطغيان، ولكنك الرحيم الرحمن، ولكنك المنان ذو الجلال والإحسان، لا تمنع عبدك المخطئ المسرف عفوك ورحمتك."},
- {p:"fajr",t:"يا رب إن عظمت ذنوبي كثرةً فلقد علمت بأن عفوك أعظمُ\nإن كان لا يدعوك إلا محسنٌ فبمن يلوذ ويستجير المجرمُ؟"},
- {p:"dhuhr",t:"اللهم اكفني بحلالك عن حرامك وأغنني بفضلك عمن سواك"},
- {p:"dhuhr",t:"يا فتّاح يا عليم يا واسع يا حكيم يا كريم يا رحيم"},
- {p:"dhuhr",t:"رب اختر لي ولا تخيّرني"},
- {p:"dhuhr",t:"اللهم كما كِدت ليوسف فكِد لي ولا تكِد عليّ"},
- {p:"asr",t:"اللهم ارزقنا باللي يستاهلنا ولا يستسهلنا"},
- {p:"asr",t:"اللهم ألّف بين قلوبنا وأصلح ذات بيننا واهدنا سبل السلام"},
- {p:"asr",t:"اللهم اقضِ حاجة كل من وكّلني بدعائك، وارزقهم من خيري الدنيا والآخرة"},
- {p:"maghrib",t:"اللهم لا تلمني فيما لا أملك (قلبي)"},
- {p:"maghrib",t:"اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الهَمِّ، وَالحَزَنِ، وَالعَجْزِ، وَالكَسَلِ، وَالبُخْلِ وَالجُبْنِ، وَضَلَعِ الدَّيْنِ، وَغَلَبَةِ الرِّجَالِ، اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ جَهْدِ البَلَاءِ، وَدَرَكِ الشَّقَاءِ، وَسُوءِ القَضَاءِ، وَشَمَاتَةِ الأَعْدَاءِ"},
- {p:"maghrib",t:"يا فارج الهمّ ويا كاشف الغم، فرّج همي ويسّر أمري، وارحم ضعفي وقلة حيلتي، وارزقني من حيث لا أحتسب يا رب العالمين. اللهم إني أسألك أن تجعل خير عملي آخره، وخير أيامي يوم ألقاك فيه، إنك على كل شيء قدير."},
- {p:"maghrib",t:"اللهم إني ولّيتك أمري، فأعوذ بك من سوء حظي وضيق صدري وفراغ صبري، واجعلني يا رب ممن نظرت إليه فرحمته، وسمعت دعاءه فأجبته"},
- {p:"isha",t:"وَذَا النُّونِ إِذ ذَّهَبَ مُغَاضِبًا فَظَنَّ أَن لَّن نَّقْدِرَ عَلَيْهِ فَنَادَىٰ فِي الظُّلُمَاتِ أَن لَّا إِلَٰهَ إِلَّا أَنتَ سُبْحَانَكَ إِنِّي كُنتُ مِنَ الظَّالِمِينَ ۝ فَاسْتَجَبْنَا لَهُ وَنَجَّيْنَاهُ مِنَ الْغَمِّ ۚ وَكَذَٰلِكَ نُنجِي الْمُؤْمِنِينَ"},
- {p:"isha",t:"اللهم إليك أشكو ضعف قوتي، وقلة حيلتي، وهواني على الناس، يا أرحم الراحمين، أنت رب المستضعفين وأنت ربي، إلى من تكلني؟ إلى بعيد يتجهمني، أم إلى عدو ملّكته أمري؟ إن لم يكن بك غضب عليّ فلا أبالي، غير أن عافيتك هي أوسع لي. أعوذ بنور وجهك الذي أشرقت له الظلمات وصلح عليه أمر الدنيا والآخرة، أن يحل عليّ غضبك أو ينزل بي سخطك، لك العتبى حتى ترضى، ولا حول ولا قوة إلا بك."},
- {p:"isha",t:"اللهم أدعوك دعاء من اشتدت فاقته، وضعفت قوته، وقلّت حيلته، دعاء الغريق المضطر البائس الفقير، الذي لا يجد لكشف ما هو فيه من الذنوب إلا أنت، فيسّر أمري، واكشف ما بي من ضر، إنك أرحم الراحمين، لا إله إلا أنت سبحانك إني كنت من الظالمين"}
-];
+/* personal lists are never shipped in the app: each user adds their own */
+var USER_LIST=[];
 function addUserList(){
   if(S.userList1)return;var have={};S.duas.forEach(function(d){have[d.text]=1});
   USER_LIST.forEach(function(u){if(!have[u.t])S.duas.push({id:uid(),text:u.t,note:"",p:u.p})});
@@ -1124,6 +1212,92 @@ function prayerTimes(date,P){
 }
 function hm(dt){if(!dt||isNaN(dt))return "--:--";return ("0"+dt.getHours()).slice(-2)+":"+("0"+dt.getMinutes()).slice(-2)}
 function ptOn(){return S.pt&&S.pt.on&&S.pt.name}
+
+/* ---------- default people (generic, same for every user) ---------- */
+var DEF_PEOPLE=[
+ {def:"father",g:"m",en:"My father",fr:"Mon père",ar:"أبي",rel:"Family",ask:"اللهم اغفر لأبي وارحمه، وعافه واعفُ عنه، واجزه عني خير الجزاء، واجمعني به في الفردوس الأعلى",d:["v1"]},
+ {def:"mother",g:"f",en:"My mother",fr:"Ma mère",ar:"أمي",rel:"Family",ask:"اللهم اغفر لأمي وارحمها، وبارك لها في عمرها وصحتها، واجزها عني خير الجزاء، واجمعني بها في الفردوس الأعلى",d:["v1"]},
+ {def:"brothers",g:"m",en:"My brothers",fr:"Mes frères",ar:"إخوتي",rel:"Family",ask:"اللهم احفظ إخوتي، واهدهم وأصلح أحوالهم، وارزقهم من حيث لا يحتسبون"},
+ {def:"sisters",g:"f",en:"My sisters",fr:"Mes sœurs",ar:"أخواتي",rel:"Family",ask:"اللهم احفظ أخواتي، واهدهنّ وأصلح أحوالهنّ، وارزقهنّ من خيري الدنيا والآخرة"},
+ {def:"grand",g:"m",en:"My grandparents",fr:"Mes grands-parents",ar:"أجدادي",rel:"Family",ask:"اللهم ارحم أجدادي واغفر لهم، وأعلِ درجاتهم في الجنة"},
+ {def:"family",g:"m",en:"My family and relatives",fr:"Ma famille et mes proches",ar:"أهلي وأقاربي",rel:"Family",ask:"اللهم أصلح ذات بيننا، وألّف بين قلوبنا، واجمعنا في الفردوس الأعلى"},
+ {def:"friends",g:"m",en:"My friends",fr:"Mes amis",ar:"أصدقائي",rel:"Friend",ask:"اللهم اجمعنا على طاعتك، واجعلنا من المتحابّين فيك، واجمعنا في جنتك"},
+ {def:"teachers",g:"m",en:"Those who taught me",fr:"Ceux qui m'ont appris",ar:"من علّمني",rel:"Teacher",ask:"اللهم اجزِ عني كل من علّمني خيرًا خير الجزاء، وبارك له في علمه وعمله وعمره"},
+ {def:"asked",g:"m",en:"Everyone who asked me for dua",fr:"Tous ceux qui m'ont demandé une dua",ar:"كل من أوصاني بالدعاء",rel:"",ask:"اللهم اقضِ حاجة كل من وكّلني بدعائك، وارزقهم من خيري الدنيا والآخرة"},
+ {def:"prophets",g:"m",en:"The Prophet ﷺ and all the Prophets",fr:"Le Prophète ﷺ et tous les prophètes",ar:"النبي ﷺ وسائر الأنبياء",rel:"",ask:"اللهم صلِّ على محمد وعلى آل محمد، كما صليت على إبراهيم وعلى آل إبراهيم، إنك حميد مجيد. وسلامٌ على المرسلين، والحمد لله رب العالمين"},
+ {def:"sahaba",g:"m",en:"The Sahaba",fr:"Les Compagnons",ar:"الصحابة",rel:"",ask:"رضي الله عن الصحابة أجمعين، وجزاهم عن الإسلام وأهله خير الجزاء",d:["d2"]},
+ {def:"ummah",g:"m",en:"Muslims everywhere",fr:"Les musulmans partout",ar:"المسلمون في كل مكان",rel:"",ask:"اللهم انصر المستضعفين من المسلمين في كل مكان، وفرّج همّ المهمومين، واشفِ مرضاهم، واهدِ ضالّهم"},
+ {def:"dead",g:"m",en:"The deceased Muslims",fr:"Les musulmans décédés",ar:"موتى المسلمين",rel:"Deceased",ask:"اللهم اغفر لموتى المسلمين، ونوّر قبورهم، وارفع درجاتهم في المهديين",d:["d2"]}
+];
+function defPerson(x){return x.def?DEF_PEOPLE.filter(function(d){return d.def===x.def})[0]:null}
+function personName(x){var d=defPerson(x);if(d&&!x.custom)return d[LANG]||d.en;return x.name}
+function addDefPeople(){
+  if(S.defPeople1)return;
+  DEF_PEOPLE.forEach(function(d){if(!S.people.some(function(x){return x.def===d.def}))S.people.push({id:uid(),def:d.def,name:d.en,g:d.g,rel:d.rel,ask:d.ask,c:[],d:(d.d||[]).slice(),p:""})});
+  S.defPeople1=1;
+}
+
+/* ---------- Discover duas (general, for everyone) + daily favorites ---------- */
+var DISCOVER=[
+ {id:"x1",src:"Muslim · at-Tirmidhi",ar:"اللهم اغفر لنا ما قدّمنا وما أخّرنا، وما أسررنا وما أعلنّا، وما أسرفنا، وما أنت أعلم به منّا. اللهم اقسم لنا من خشيتك ما تحول به بيننا وبين معاصيك، ومن طاعتك ما تبلّغنا به جنتك، ومن اليقين ما تهوّن به علينا مصائب الدنيا، اللهم متّعنا بأسماعنا وأبصارنا، واجعلهما الوارث منّا، واجعل ثأرنا على من ظلمنا، وانصرنا على من عادانا، ولا تجعل مصيبتنا في ديننا، ولا تجعل الدنيا أكبر همّنا ولا مبلغ علمنا، ولا إلى النار طريقنا، ولا تسلّط علينا من لا يرحمنا يا أرحم الراحمين",
+  en:"Forgiveness for all our sins; a fear of Allah that keeps us from sin, obedience that brings us to Jannah, certainty that lightens hardship; and never making this world our greatest concern.",
+  fr:"Le pardon de tous nos péchés ; une crainte d'Allah qui nous éloigne du péché, une obéissance qui mène au Paradis, une certitude qui allège les épreuves ; et que ce monde ne soit jamais notre plus grand souci."},
+ {id:"x2",src:"Al 'Imran 3:26 · at-Tabarani",ar:"اللَّهُمَّ مَالِكَ الْمُلْكِ تُؤْتِي الْمُلْكَ مَنْ تَشَاءُ وَتَنْزِعُ الْمُلْكَ مِمَّنْ تَشَاءُ وَتُعِزُّ مَنْ تَشَاءُ وَتُذِلُّ مَنْ تَشَاءُ، بِيَدِكَ الْخَيْرُ، إِنَّكَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ. رحمنَ الدنيا والآخرة ورحيمَهما، تعطيهما من تشاء وتمنع منهما من تشاء، ارحمنا رحمةً تُغنينا بها عن رحمة من سواك",
+  en:"O Allah, Owner of all sovereignty… in Your hand is all good. Have mercy on us with a mercy that frees us from needing anyone else's.",
+  fr:"Ô Allah, Maître de la royauté… dans Ta main est le bien. Fais-nous une miséricorde qui nous dispense de celle de tout autre que Toi."},
+ {id:"x3",src:"",ar:"اللهم أدخلنا جنة الفردوس الأعلى من غير حساب ولا سابق عذاب، واجعلنا ممن تكرمهم برؤية وجهك الكريم يا رحمن يا رحيم",
+  en:"Enter us into the highest Firdaws without reckoning or punishment, and honour us with seeing Your Noble Face.",
+  fr:"Fais-nous entrer au Firdaws le plus élevé sans jugement ni châtiment, et honore-nous de la vision de Ton noble Visage."},
+ {id:"x4",src:"",ar:"اللهم احشرنا مع رسولك الحبيب عليه الصلاة والسلام، اللهم أحينا على سنته وتوفنا على دينه وملّته، واسقنا بيده الشريفة شربةً هنيئةً لا نظمأ بعدها أبدًا",
+  en:"Gather us with Your beloved Messenger ﷺ, let us live on his Sunnah and die on his religion, and let us drink from his noble hand, never to thirst again.",
+  fr:"Rassemble-nous avec Ton Messager bien-aimé ﷺ, fais-nous vivre sur sa Sunna et mourir sur sa religion, et abreuve-nous de sa noble main, sans plus jamais avoir soif."},
+ {id:"x5",src:"Al 'Imran 3:8",ar:"رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِن لَّدُنكَ رَحْمَةً ۚ إِنَّكَ أَنتَ الْوَهَّابُ",
+  en:"Our Lord, let not our hearts deviate after You have guided us, and grant us mercy from Yourself.",
+  fr:"Notre Seigneur, ne laisse pas dévier nos cœurs après nous avoir guidés, et accorde-nous Ta miséricorde."},
+ {id:"x6",src:"",ar:"اللهم اجعل القرآن العظيم ربيع قلوبنا، ونور صدورنا، وجلاء أحزاننا، وذهاب همومنا، اللهم علّمنا منه ما جهلنا، وذكّرنا منه ما نُسّينا، وارزقنا تلاوته آناء الليل وأطراف النهار، وارزقنا تدبّره والعمل به",
+  en:"Make the Quran the spring of our hearts and the light of our chests; teach us what we don't know, remind us of what we forgot, and grant us its recitation, reflection and practice.",
+  fr:"Fais du Coran le printemps de nos cœurs et la lumière de nos poitrines ; enseigne-nous ce que nous ignorons, rappelle-nous ce que nous avons oublié, et accorde-nous sa récitation, sa méditation et sa pratique."},
+ {id:"x7",src:"",ar:"اللهم اشفِ مرضانا، وارحم موتانا، وأسعد قلوبنا، واجعلنا من المقبولين عندك في الدنيا والآخرة، برحمتك يا أرحم الراحمين",
+  en:"Heal our sick, have mercy on our dead, make our hearts happy, and make us among those You accept.",
+  fr:"Guéris nos malades, fais miséricorde à nos morts, réjouis nos cœurs, et fais de nous des acceptés auprès de Toi."},
+ {id:"x8",src:"",ar:"اللهم لا تدع لنا ذنبًا إلا غفرته، ولا همًّا إلا فرّجته، ولا دَينًا إلا قضيته، ولا عازبًا إلا زوّجته، ولا مريضًا إلا شفيته، ولا مبتلى إلا عافيته، ولا ضالًّا إلا هديته، ولا غائبًا إلا رددته، ولا مظلومًا إلا نصرته، ولا أسيرًا إلا فككته، ولا ميتًا إلا رحمته، ولا حاجةً لنا فيها صلاح ولك فيها رضا إلا قضيتها ويسّرتها بفضلك يا رب",
+  en:"Leave no sin unforgiven, no worry unrelieved, no debt unpaid, no single person unmarried, no sick person unhealed… and no need of ours that pleases You unfulfilled.",
+  fr:"Ne laisse aucun péché sans pardon, aucun souci sans soulagement, aucune dette sans règlement, aucun célibataire sans mariage, aucun malade sans guérison… et aucun besoin qui Te plaît sans l'exaucer."},
+ {id:"x9",src:"",ar:"اللهم انصر إخواننا المستضعفين من المسلمين، اللهم انصر إخواننا المستضعفين في فلسطين، اللهم إنا نستودعك غزة وأهلها، اللهم انصرهم واربط على قلوبهم، وكن لهم معينًا ونصيرًا، اللهم ارحم موتاهم واشفِ مرضاهم، وآمِن روعهم، وسدّد رميهم، واجبر كسرهم، اللهم عليك بعدوك وعدوهم يا قوي يا عزيز",
+  en:"Support our oppressed brothers in Palestine; we entrust Gaza and its people to You. Strengthen their hearts, have mercy on their dead, heal their sick and mend what is broken.",
+  fr:"Soutiens nos frères opprimés en Palestine ; nous Te confions Gaza et ses habitants. Affermis leurs cœurs, fais miséricorde à leurs morts, guéris leurs malades et répare ce qui est brisé."},
+ {id:"x10",src:"at-Tirmidhi",ar:"سبحانك اللهم وبحمدك، نشهد أن لا إله إلا أنت، نستغفرك ونتوب إليك",
+  en:"Glory be to You, O Allah, and praise; we bear witness there is no god but You; we seek Your forgiveness and repent to You. (To close a sitting.)",
+  fr:"Gloire et louange à Toi, ô Allah ; nous attestons qu'il n'y a de divinité que Toi ; nous implorons Ton pardon et revenons à Toi. (Pour clore une assemblée.)"},
+ {id:"x11",src:"al-'Asr 103",ar:"وَالْعَصْرِ ۝ إِنَّ الْإِنسَانَ لَفِي خُسْرٍ ۝ إِلَّا الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ وَتَوَاصَوْا بِالْحَقِّ وَتَوَاصَوْا بِالصَّبْرِ",
+  en:"Surat al-'Asr: the Companions would recite it to each other before parting.",
+  fr:"Sourate al-'Asr : les Compagnons se la récitaient avant de se séparer."},
+ {id:"x12",src:"",ar:"اللهم صلِّ وسلّم وبارك على نبينا محمد عدد ما ذكره الذاكرون وغفل عن ذكره الغافلون، وبلّغ الأنبياء منا السلام، والصحابة منا التحية، وارضَ عنهم وأرضهم",
+  en:"Send prayers, peace and blessings on our Prophet Muhammad ﷺ as many times as he is remembered and forgotten; convey our salam to the Prophets and our greetings to the Sahaba.",
+  fr:"Prie, salue et bénis notre Prophète Muhammad ﷺ autant de fois qu'il est évoqué et oublié ; transmets notre salam aux prophètes et nos salutations aux Compagnons."}
+];
+EXTRA.push({k:"fav",en:"Daily favorites",ar:"أدعيتي المفضلة",i:"heart",sub:"The duas you make every day",info:"Your favorite duas, to make every day. Add some from Discover duas or write your own.",dhikr:[]});
+FR_EX.fav={en:"Favorites du jour",sub:"Les duas que tu fais chaque jour",info:"Tes duas favorites, à faire chaque jour. Ajoute-en depuis Découvrir des duas, ou écris les tiennes."};
+AR_EX.fav={en:"أدعيتي المفضلة",sub:"أدعية تدعو بها كل يوم",info:"أدعيتك المفضلة لتدعو بها كل يوم. أضف من «اكتشف أدعية» أو اكتب أدعيتك."};
+SRC_AR["al-'Asr 103"]="سورة العصر";SRC_AR["Muslim · at-Tirmidhi"]="مسلم، الترمذي";SRC_AR["Al 'Imran 3:26 · at-Tabarani"]="آل عمران 26، الطبراني";
+function discMeaning(x){return LANG==="fr"?x.fr:LANG==="ar"?"":x.en}
+function isFav(x){return S.duas.some(function(d){return d.disc===x.id&&d.p==="fav"})}
+function renderDiscover(){
+  var h=backHdr(L("Discover duas"),"",L("Beautiful duas to make your own"));
+  h+='<div class="tbox"><div class="ico">'+ic("sparkles",22)+'</div><div class="t"><span style="color:var(--ink);font-size:14px;margin:0">'+L("Tap the heart to add a dua to your daily favorites, or + to add it after a prayer.")+'</span></div></div>';
+  h+='<button class="btn soft" id="favAll" style="margin-bottom:12px">'+ic("heart",18)+L("Add all to my favorites")+'</button>';
+  DISCOVER.forEach(function(x){var f=isFav(x),m=discMeaning(x);
+    h+='<div class="dk"><div class="arx long">'+x.ar+'</div>'+(m&&S.settings.tr?'<div class="tr">'+esc(m)+'</div>':'')+
+      '<div class="meta">'+(x.src?'<span class="tag">'+esc(srcT(x.src))+'</span>':'')+'<button class="mini fav'+(f?" on":"")+'" data-fav="'+x.id+'" style="margin-inline-start:auto" aria-label="Favorite">'+ic("heart",17,f?2.2:1.6)+'</button><button class="mini" data-dadd="'+x.id+'" aria-label="Add">'+ic("plus",17)+'</button></div></div>'});
+  app.innerHTML=h;setFooter("");
+  document.getElementById("back").onclick=back;
+  function addFav(x){if(!isFav(x))S.duas.push({id:uid(),text:x.ar,note:"",disc:x.id,p:"fav"})}
+  app.querySelectorAll("[data-fav]").forEach(function(b){b.onclick=function(){var x=DISCOVER.filter(function(q){return q.id===b.dataset.fav})[0];
+    if(isFav(x)){S.duas=S.duas.filter(function(d){return !(d.disc===x.id&&d.p==="fav")});toast(L("Removed from favorites"))}else{addFav(x);toast(L("Added to your daily favorites"))}
+    save();var y=window.scrollY;render();window.scrollTo(0,y)}});
+  app.querySelectorAll("[data-dadd]").forEach(function(b){b.onclick=function(){var x=DISCOVER.filter(function(q){return q.id===b.dataset.dadd})[0];editDua(null,"fajr",{text:x.ar,disc:x.id})}});
+  document.getElementById("favAll").onclick=function(){DISCOVER.forEach(addFav);save();toast(L("Added to your daily favorites"));var y=window.scrollY;render();window.scrollTo(0,y)};
+}
 
 /* ---------- icons ---------- */
 var IC={
@@ -1188,7 +1362,7 @@ function ring(p,s){s=s||34;var r=(s-4)/2,c=2*Math.PI*r;
 function checkHtml(on,attr){return '<button class="check'+(on?" on":"")+'" '+attr+' aria-label="Done">'+ic("check",16,2.4)+'</button>'}
 function pName(k){var p=PRAYERS.filter(function(x){return x.k===k})[0];return p?(LANG==="ar"?p.ar:p.en):k}
 function applyTheme(){document.documentElement.setAttribute("data-theme",S.settings.dark?"dark":"light");
-  try{document.querySelector('meta[name=theme-color]').setAttribute("content",S.settings.dark?"#1D2622":"#F4F0E8")}catch(e){}}
+  try{document.querySelector('meta[name=theme-color]').setAttribute("content",S.settings.dark?"#0F1915":"#F5F3EE")}catch(e){}}
 
 
 /* ---------- logo & background ---------- */
@@ -1231,7 +1405,7 @@ function celebrate(){
     h+='<svg width="'+s+'" height="'+s+'" viewBox="-1 -1 2 2" style="--x:'+Math.round(Math.cos(a)*r)+'px;--y:'+Math.round(Math.sin(a)*r)+'px;animation-delay:'+(Math.random()*.15).toFixed(2)+'s;color:'+(i%3?"var(--accent2)":"var(--accent)")+'">'+SPARK+'</svg>'}
   b.innerHTML=h;document.body.appendChild(b);setTimeout(function(){b.remove()},1800);
 }
-function openGo(x){layer.innerHTML="";if(x.x)go({name:"extra",k:x.x,m:x.m});else if(x.k)go({name:"prayer",k:x.k,tab:x.tab||"adhkar"})}
+function openGo(x){layer.innerHTML="";if(x.home){go({name:"today"});return}if(x.x)go({name:"extra",k:x.x,m:x.m});else if(x.k)go({name:"prayer",k:x.k,tab:x.tab||"adhkar"})}
 function fakeNotif(i){
   var n=document.createElement("button");n.className="notif";
   n.innerHTML='<div class="ni">'+ic("mosque",20)+'</div><div><small>Wird · '+L("now")+'</small><b>'+esc(i.title)+'</b><span>'+esc(i.body)+'</span></div>';
@@ -1262,6 +1436,7 @@ var duaFilter="all";
 function go(v){
   if(v.name==="prayer")view.screen={type:"prayer",k:v.k,tab:v.tab||"adhkar"};
   else if(v.name==="extra")view.screen={type:"extra",k:v.k,m:v.m};
+  else if(v.name==="discover")view.screen={type:"discover"};
   else{view.screen=null;view.tab=v.name==="home"?"today":(v.name||view.tab)}
   render();window.scrollTo(0,0);
 }
@@ -1279,11 +1454,15 @@ function setNav(show){
   n.innerHTML='<div class="in">'+TABS.map(function(t){return '<button data-tab="'+t.k+'" class="'+(view.tab===t.k?"on":"")+'"><span class="pill">'+ic(t.i,22)+'</span>'+L(t.l)+'</button>'}).join("")+'</div>';
   n.querySelectorAll("[data-tab]").forEach(function(b){b.onclick=function(){if(view.tab===b.dataset.tab&&!view.screen){window.scrollTo({top:0,behavior:"smooth"});return}go({name:b.dataset.tab})}});
 }
+function showFab(fn,label){var f=document.getElementById("fab");if(!f){f=document.createElement("button");f.id="fab";f.className="fab";document.body.appendChild(f)}
+  f.innerHTML=ic("plus",26,2.2);f.setAttribute("aria-label",label||"Add");f.style.display="";f.classList.toggle("high",!!view.screen);f.onclick=fn}
+function hideFab(){var f=document.getElementById("fab");if(f)f.style.display="none"}
 function render(){
+  hideFab();
   LANG=S.settings.lang||"en";document.documentElement.lang=LANG;document.documentElement.dir=LANG==="ar"?"rtl":"ltr";
   applyTheme();applyFx();buildFx();try{document.documentElement.style.zoom=({s:.9,m:1,l:1.1})[S.settings.size||"m"]}catch(e){}
   if(view.screen){setNav(false);
-    if(view.screen.type==="prayer")renderPrayer();else renderExtra();
+    if(view.screen.type==="prayer")renderPrayer();else if(view.screen.type==="discover")renderDiscover();else renderExtra();
   }else{setFooter("");setNav(true);
     ({today:renderToday,duas:renderDuas,moments:renderMoments,people:renderPeople,settings:renderSettings})[view.tab]();
   }
@@ -1293,7 +1472,7 @@ function hdr(eyebrow,title,sub,right){
   return '<div class="hdr"><div class="t">'+(eyebrow?(eyebrow.indexOf('class="brand"')>=0?eyebrow:'<div class="eyebrow">'+eyebrow+'</div>'):'')+'<h1>'+title+'</h1>'+(sub?'<div class="sub">'+sub+'</div>':'')+'</div>'+(right||'')+'</div>';
 }
 function backHdr(title,ar,sub){
-  return '<div class="hdr" style="align-items:center"><button class="ibtn" id="back" aria-label="Back">'+ic("back",22)+'</button><div class="t"><h1 style="font-size:28px">'+title+(ar?'<span class="ar">'+ar+'</span>':'')+'</h1>'+(sub?'<div class="sub">'+sub+'</div>':'')+'</div></div>';
+  return '<div class="topbar"><button class="ibtn" id="back" aria-label="Back">'+ic("back",22)+'</button></div><div class="hdr" style="padding-top:4px"><div class="t"><h1 style="font-size:28px">'+title+(ar?'<span class="ar">'+ar+'</span>':'')+'</h1>'+(sub?'<div class="sub">'+sub+'</div>':'')+'</div></div>';
 }
 
 /* ---------- TODAY ---------- */
@@ -1305,43 +1484,74 @@ function renderToday(){
   var week="";
   for(var i=6;i>=0;i--){var d=new Date();d.setDate(d.getDate()-i);var c=dayCount(dkey(d));
     week+='<div class="day'+(i===0?" today":"")+'"><div class="dot'+(c>=5?" full":"")+'"><i style="height:'+(c/5*100)+'%"></i></div><span>'+d.toLocaleDateString(LANG,{weekday:"narrow"})+'</span></div>'}
-  var next=PRAYERS.filter(function(p){return !progress(p.k).done})[0],c=dayCount(today);
+  var PS=prayerState(),c=dayCount(today);
+  var next=PRAYERS.filter(function(p){return PS.st[p.k]==="current"})[0]||PRAYERS.filter(function(p){return PS.st[p.k]==="upcoming"})[0];
+  var nowMode=next&&PS.st[next.k]==="current";
   var arch='<svg class="arch" width="200" height="230" viewBox="0 0 200 230" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 230V110C20 55 60 20 100 5c40 15 80 50 80 105v120"/><path d="M45 230V118c0-40 28-68 55-80 27 12 55 40 55 80v112"/><path d="M70 230V128c0-26 15-44 30-52 15 8 30 26 30 52v102"/></svg>';
   var hero;
   var tws='<svg class="tw" width="12" height="12" viewBox="-1 -1 2 2" style="right:40px;top:26px">'+SPARK+'</svg><svg class="tw" width="8" height="8" viewBox="-1 -1 2 2" style="right:110px;top:60px;animation-delay:-1.5s">'+SPARK+'</svg><svg class="tw" width="7" height="7" viewBox="-1 -1 2 2" style="right:24px;top:96px;animation-delay:-2.6s">'+SPARK+'</svg>';
   arch+=tws;
-  if(next){var th=S.themes[next.k],pr=progress(next.k);
-    hero='<div class="hero">'+arch+'<div class="lbl">'+L(pr.pct>0?"Continue":"Next wird")+' · '+L("{c} of 5 done",{c:c})+'</div><div class="nm">'+dualN(next.en,next.ar)+(ptOn()?'<span class="htm">'+hm(prayerTimes(new Date())[next.k])+'</span>':'')+'</div>'+
-      '<div class="area">'+ic(th.i,16)+L("Praying for {t}",{t:esc(themeT(next.k))})+'</div><div class="bar"><i style="width:'+Math.round(pr.pct*100)+'%"></i></div>'+
-      '<button class="go" data-p="'+next.k+'">'+L(pr.pct>0?"Continue":"Begin")+' '+ic("chevR",18,2)+'</button>'+
-      '<div class="steps">'+L("Adhkar")+' '+ic("chevR",12)+' '+(smFor(next.k).length?(smiT(next.k,"tab")+' '+ic("chevR",12)+' '):'')+L("Duas")+' '+ic("chevR",12)+' '+L("Done")+'</div></div>';
-  }else hero='<div class="hero">'+arch+'<div class="lbl">'+L("Today")+'</div><div class="nm" style="font-size:32px">'+(LANG==="ar"?"ما شاء الله":"Masha\'Allah")+'</div><div class="area">'+ic("check",16,2)+L("All five are complete. May Allah accept it.")+'</div><div class="bar"><i style="width:100%"></i></div><button class="go" data-goto="moments">'+L("Special moments")+' '+ic("chevR",18,2)+'</button></div>';
-  var PT=ptOn()?prayerTimes(new Date()):null;
-  var rows=PRAYERS.map(function(p){var th=S.themes[p.k],pr=progress(p.k),isN=next&&next.k===p.k;
-    return '<button class="pr'+(pr.done?" done":"")+(isN?" next":"")+'" data-p="'+p.k+'"><div class="ico">'+ic(PICON[p.k],22)+'</div><div class="m"><div class="nm">'+dualN(p.en,p.ar)+'</div><div class="s">'+esc(themeT(p.k))+' · '+L("{n} duas",{n:duasFor(p.k).length})+'</div></div>'+
-      (PT?'<span class="ptm">'+hm(PT[p.k])+'</span>':'')+(pr.done?'<div class="check on">'+ic("check",16,2.4)+'</div>':ring(pr.pct))+'</button>'}).join("");
+  hero=heroHtml(next,nowMode,PS,c,arch);
+  var tl='<div class="tline">'+PRAYERS.map(function(p){var st=PS.st[p.k],isN=next&&next.k===p.k;
+      return '<button class="tl '+st+(isN?" cur":"")+'" data-p="'+p.k+'"><span class="tli">'+(st==="done"?ic("check",15,2.4):st==="missed"?ic("x",14,2.2):ic(PICON[p.k],16))+'</span><b>'+pName(p.k)+'</b><small>'+hm(PS.A[p.k])+'</small></button>'}).join("")+'</div>';
+  var cards=smartCards(PS);
   var qi=now.getDate()%QUOTES.length,q=QUOTES[qi],qen=LANG==="fr"?FR_Q[qi]:LANG==="ar"?AR_Q[qi]:q.en;
   app.innerHTML=hdr('<div class="brand">'+logoSvg(30)+'<span>'+esc(greeting())+'</span></div>',cap1(now.toLocaleDateString(LANG,{weekday:"long",day:"numeric",month:"long"})),esc(hijri(now)),
-      '<button class="ibtn" id="bellB" aria-label="Reminders">'+ic(S.rem.on?"bell":"belloff",20)+'</button>')+
-    '<div class="card streak"><div class="fl">'+ic("flame",22)+'</div><div><div class="n">'+streak()+'</div><div class="l">'+L(streak()===1?"day streak":"days streak")+'</div></div><div class="week">'+week+'</div></div>'+
-    hero+'<button class="jw" id="jwB"><div class="ico">'+ic("sparkles",20)+'</div><div class="t"><b>'+L("Don\'t know what to say?")+'</b><small>'+L("Jawami\' al-Dua · everything in a few minutes")+'</small></div>'+ic("chevR",18)+'</button>'+
-    '<div class="sec">'+L("Today's prayers")+'</div>'+rows+
+      '<button class="spill" id="stkB" aria-label="Streak">'+ic("flame",16)+'<b>'+streak()+'</b></button><button class="ibtn" id="bellB" aria-label="Reminders">'+ic(S.rem.on?"bell":"belloff",20)+'</button>')+
+    palCard()+hero+tl+cards+
     '<div class="quote"><div class="qlogo">'+logoSvg(32)+'</div>'+q.ar+'<small>'+esc(qen)+'</small></div>';
-  document.getElementById("jwB").onclick=function(){go({name:"extra",k:"jawami"})};
+  app.querySelectorAll("[data-x]").forEach(function(b){b.onclick=function(){go({name:"extra",k:b.dataset.x,m:b.dataset.m||undefined})}});
+  bindPal();
+  app.querySelectorAll("[data-disc]").forEach(function(b){b.onclick=function(){go({name:"discover"})}});
+  app.querySelectorAll("[data-gop]").forEach(function(b){b.onclick=function(){go({name:"people"})}});
+  document.getElementById("stkB").onclick=function(){
+    dialog({title:L(streak()===1?"day streak":"days streak")+" · "+streak(),body:'<div class="card streak" style="box-shadow:none"><div class="fl">'+ic("flame",22)+'</div><div><div class="n">'+streak()+'</div><div class="l">'+L("best {b}",{b:best()})+'</div></div><div class="week">'+week+'</div></div><p style="margin-top:12px">'+L("Finish all five prayers' wird to keep your streak alive.")+'</p>',actions:[{label:"OK",cls:"pri"}]})};
   document.getElementById("bellB").onclick=function(){go({name:"settings"});var r=document.getElementById("remSec");if(r)r.scrollIntoView()};
   app.querySelectorAll("[data-p]").forEach(function(b){b.onclick=function(){go({name:"prayer",k:b.dataset.p,tab:"adhkar"})}});
   app.querySelectorAll("[data-goto]").forEach(function(b){b.onclick=function(){go({name:b.dataset.goto})}});
 }
 
+function tile(attrs,icon,title,sub,extra){return '<button class="tile" '+attrs+'><div class="ico">'+icon+'</div><b>'+title+'</b><small dir="auto">'+sub+'</small>'+(extra||'')+'</button>'}
+function smartCards(PS){
+  var now=new Date(),h="",iq=(S.pt&&S.pt.iq)||PT_DEF.iq,m=null,mt="";
+  PRAYERS.forEach(function(p){var a=PS.A[p.k];if(now>=a&&now<addMin(a,iq[p.k]||10)){m="adhan";mt=L("Now · between the adhan and the iqama of {p}",{p:pName(p.k)})}});
+  if(!m&&ptOn()){var y=prayerTimes(new Date(now.getTime()-864e5)),t=prayerTimes(now);
+    if((now>=y.lastThird&&now<t.fajr)||now>=t.lastThird){m="night";mt=L("Now · the last third of the night")}
+    else if(now.getDay()===5&&now>=t.fridayHour&&now<t.maghrib){m="friday";mt=L("Now · the answered hour of Friday")}}
+  if(m)h+='<button class="jw gold" data-x="accepted" data-m="'+m+'"><div class="ico">'+ic("star",20)+'</div><div class="t"><b>'+esc(mt)+'</b><small>'+L("Your duas are answered now: open your list")+'</small></div>'+ic("chevR",18)+'</button>';
+  var g="";
+  var fv=duasFor("fav");
+  g+=tile(fv.length?'data-x="fav"':'data-disc="1"',ic("heart",19),L("My favorite duas"),fv.length?L("{n} duas",{n:fv.length}):L("Pick your daily favorites"));
+  g+=tile('data-x="jawami"',ic("sparkles",19),exT({k:"jawami",en:"Jawami' al-Dua"},"en"),L("Don\'t know what to say?"));
+  var LP=plog("people"),todo=S.people.filter(function(x){return !LP.d[x.id]});
+  if(todo.length){var x=todo[new Date().getDate()%todo.length];
+    g+=tile('data-gop="1"',x.def?ic(PICON_P[x.def]||"heart",19):'<span class="ini">'+esc(initials(x.name))+'</span>',L("Pray for {n} today",{n:esc(x.def&&!x.custom&&LANG!=="ar"?personName(x).charAt(0).toLowerCase()+personName(x).slice(1):personName(x))}),L("{d} of {n} today",{d:S.people.length-todo.length,n:S.people.length}))}
+  else g+=tile('data-gop="1"',ic("users",19),L("People"),L("Everyone prayed for today"),'<span class="tdone">'+ic("check",12,2.6)+'</span>');
+  g+=tile('data-x="accepted"',ic("star",19),exT({k:"accepted",en:"Istijaba times"},"en"),L("{n} duas",{n:duasFor("accepted").length}));
+  h+='<div class="tiles">'+g+'</div>';
+  var all=[];DUA_LIB.forEach(function(c){c.items.forEach(function(it){all.push(it)})});
+  var dd=all[Math.floor(Date.now()/864e5)%all.length],mean=libMeaning(dd,LANG);
+  h+='<div class="sec">'+L("Dua of the day")+'</div><div class="dk"><div class="arx">'+dd.ar+'</div>'+(mean&&S.settings.tr?'<div class="tr">'+esc(mean)+'</div>':'')+'<div class="meta"><span class="tag">'+esc(srcT(dd.r))+'</span><button class="mini" id="addDD" style="margin-inline-start:auto" aria-label="Add">'+ic("plus",16)+'</button></div></div>';
+  setTimeout(function(){var b=document.getElementById("addDD");if(b)b.onclick=function(){if(S.duas.some(function(d){return d.lib===dd.id})){toast(L("Already in your duas"));return}
+    S.duas.push({id:uid(),text:dd.ar,note:dd.en+" ("+dd.r+")",lib:dd.id,p:"all"});save();toast(L("Dua added"))}},0);
+  return h;
+}
+function adhanOf(date){if(ptOn())return prayerTimes(date);var r={};PRAYERS.forEach(function(p){r[p.k]=atHM(date,S.rem.t["adhan_"+p.k])});return r}
+function prayerState(){var now=new Date(),A=adhanOf(now),st={};
+  PRAYERS.forEach(function(p,i){var nx=PRAYERS[i+1];
+    st[p.k]=progress(p.k).done?"done":now<A[p.k]?"upcoming":(!nx||now<A[nx.k])?"current":"missed"});
+  return {st:st,A:A}}
+
 /* ---------- DUAS TAB ---------- */
 function PLACES(){return [{k:"all",l:L("All")}].concat(PRAYERS.map(function(p){return {k:p.k,l:pName(p.k),i:PICON[p.k]}}),
-  [{k:"every",l:L("Every prayer"),i:"reset"},{k:"accepted",l:L("Priority"),i:"star"},{k:"duha",l:L("Duha"),i:"sunrise"},{k:"tahajjud",l:L("Tahajjud"),i:"night"},{k:"jawami",l:exT({k:"jawami",en:"Jawami' al-Dua"},"en"),i:"sparkles"}])}
+  [{k:"every",l:L("Every prayer"),i:"reset"},{k:"accepted",l:L("Priority"),i:"star"},{k:"duha",l:L("Duha"),i:"sunrise"},{k:"tahajjud",l:L("Tahajjud"),i:"night"},{k:"fav",l:exT({k:"fav",en:"Daily favorites"},"en"),i:"heart"},{k:"jawami",l:exT({k:"jawami",en:"Jawami' al-Dua"},"en"),i:"sparkles"}])}
 function placeLabel(k){if(k==="all")return L("Every prayer");var p=PLACES().filter(function(x){return x.k===k})[0];return p?p.l:k}
 function placeIcon(k){if(k==="all")return "reset";var p=PLACES().filter(function(x){return x.k===k})[0];return p&&p.i||"heart"}
 function renderDuas(){
-  var groups=["fajr","dhuhr","asr","maghrib","isha","all","accepted","duha","tahajjud","jawami"];
+  var groups=["fav","fajr","dhuhr","asr","maghrib","isha","all","accepted","duha","tahajjud","jawami"];
   var f=duaFilter==="every"?"all":duaFilter;
   var h=hdr(L("Your collection"),L("Duas"),L("{n} duas in your wird",{n:S.duas.length}),'<button class="ibtn acc" id="addD" aria-label="Add">'+ic("plus",22,2)+'</button>');
+  h+='<button class="jw" id="disc" style="margin:0 0 12px"><div class="ico">'+ic("sparkles",20)+'</div><div class="t"><b>'+L("Discover duas")+'</b><small>'+L("Beautiful duas to make your own")+'</small></div>'+ic("chevR",18)+'</button>';
   h+='<div class="chips-x">'+PLACES().map(function(p){return '<button class="chip'+(duaFilter===p.k?" on":"")+'" data-f="'+p.k+'">'+(p.i?ic(p.i,16):'')+p.l+'</button>'}).join("")+'</div>';
   groups.forEach(function(g){
     if(duaFilter!=="all"&&g!==f)return;
@@ -1360,6 +1570,7 @@ function renderDuas(){
   var k0=duaFilter==="all"?null:(duaFilter==="every"?"all":duaFilter);
   document.getElementById("addD").onclick=function(){editDua(null,k0)};
   document.getElementById("addD2").onclick=function(){editDua(null,k0)};
+  document.getElementById("disc").onclick=function(){go({name:"discover"})};
   app.querySelectorAll("[data-f]").forEach(function(b){b.onclick=function(){duaFilter=b.dataset.f;var x=window.scrollY;render();window.scrollTo(0,x)}});
   app.querySelectorAll("[data-e]").forEach(function(b){b.onclick=function(){editDua(b.dataset.e)}});
   var on=app.querySelector(".chips-x .chip.on");if(on&&on.scrollIntoView)on.scrollIntoView({inline:"center",block:"nearest"});
@@ -1372,9 +1583,6 @@ function renderMoments(){
   EXTRA.forEach(function(e){var d=exProgress(e.k),n=duasFor(e.k).length;
     h+='<button class="pr'+(d?" done":"")+'" data-x="'+e.k+'"><div class="ico">'+ic(e.i,22)+'</div><div class="m"><div class="nm">'+dualN(exT(e,"en"),e.ar)+'</div><div class="s">'+esc(exT(e,"sub"))+(n?' · '+L("{n} duas",{n:n}):'')+'</div></div>'+
       (d?'<div class="check on">'+ic("check",16,2.4)+'</div>':'<span class="chev">'+ic("chevR",20)+'</span>')+'</button>'});
-  h+='<div class="sec">'+L("Times of istijaba")+'</div><div class="grp">';
-  ACCEPTED.slice(0,5).forEach(function(a,i){var A=accT(i,a);h+='<div class="row"><div class="ico">'+ic(a.i,18)+'</div><div class="t">'+esc(A.t)+'<small>'+esc(srcT(a.r))+'</small></div></div>'});
-  h+='</div><button class="btn soft" data-x="accepted" style="margin-top:6px">'+L("See all {n} moments",{n:ACCEPTED.length})+' '+ic("chevR",18)+'</button>';
   h+='<div class="sec">'+L("Daily rhythm")+'</div><div class="card" style="font-size:14px;line-height:1.7;color:var(--mut)">'+
     '<div style="display:flex;gap:10px;align-items:center">'+ic("sunrise",18)+'<span><b style="color:var(--ink)">'+L("Duha")+'</b> · '+(MT?L("from {a} to {b}",{a:hm(MT.duha),b:hm(addMin(MT.dhuhr,-10))}):L("from ~20 min after sunrise until before Dhuhr"))+'</span></div>'+
     '<div style="display:flex;gap:10px;align-items:center;margin-top:8px">'+ic("night",18)+'<span><b style="color:var(--ink)">'+L("Tahajjud")+'</b> · '+(MT?L("from {a} until Fajr",{a:hm(MT.lastThird)}):L("the last third of the night"))+'</span></div>'+
@@ -1419,7 +1627,7 @@ function renderPrayer(){
   if(sc.tab==="sm"&&!sm.length)sc.tab="adhkar";
   function cntDone(list){return list.filter(function(a){return (LG.a[a.id]||0)>=a.n}).length}
   var adDone=cntDone(ad),smDone=cntDone(sm),duDone=du.filter(function(d){return LG.d[d.id]}).length;
-  var h=backHdr(pName(p.k),LANG==="ar"?"":p.ar,ic(th.i,15)+esc(themeT(p.k))+(pr.done?' · '+L("completed"):''));
+  var h=backHdr(pName(p.k),LANG==="ar"?"":p.ar,ic("clock",15)+hm(adhanOf(new Date())[p.k])+(pr.done?' · '+L("completed"):''));
   h+='<div class="seg"><button data-t="adhkar" class="'+(sc.tab==="adhkar"?"on":"")+'">'+L("Adhkar")+' <small>'+adDone+'/'+ad.length+'</small></button>'+
     (sm.length?'<button data-t="sm" class="'+(sc.tab==="sm"?"on":"")+'">'+smiT(p.k,"tab")+' <small>'+smDone+'/'+sm.length+'</small></button>':'')+
     '<button data-t="duas" class="'+(sc.tab==="duas"?"on":"")+'">'+L("Duas")+' <small>'+duDone+'/'+du.length+'</small></button></div>';
@@ -1429,10 +1637,10 @@ function renderPrayer(){
     h+='<div class="hint">'+L("Tap a card to count")+'</div>';
     list.forEach(function(a){h+=dhikrCard(a,LG)});
   }else{
-    h+='<div class="tbox"><div class="ico">'+ic(th.i,22)+'</div><div class="t"><b>'+esc(themeT(p.k))+'</b><span>'+esc(themeS(p.k))+'</span></div><button class="mini" id="edTheme" aria-label="Edit">'+ic("edit",16)+'</button></div>';
-    if(!du.length)h+='<div class="empty"><div class="ico">'+ic("hands",24)+'</div>'+L("No duas yet for this prayer.")+'</div>';
+    h+='<div class="tbox"><div class="ico" style="color:#C2554A">'+ic("heart",22)+'</div><div class="t"><b>'+L("My favorite duas")+'</b><span>'+L("Tap each one once you have said it.")+'</span></div></div>';
+    if(!du.length)h+='<div class="empty"><div class="ico">'+ic("heart",24)+'</div>'+L("Tap ♡ on a dua to make it after each prayer.")+'</div>';
     du.forEach(function(d){h+=duaCard(d,LG)});
-    h+='<button class="btn ghost" id="addD" style="margin-top:6px">'+ic("plus",18,2)+L("Add a dua for {p}",{p:pName(p.k)})+'</button>';
+    h+='<button class="btn ghost" id="addD" style="margin-top:6px">'+ic("book",18)+L("Choose my favorites")+'</button>';
     var pp=peopleFor(p.k);
     if(pp.length){h+='<div class="sec">'+ic("users",15)+L("Pray for them after {p}",{p:pName(p.k)})+'</div>';pp.forEach(function(x){h+=personCard(x,false)})}
   }
@@ -1461,8 +1669,7 @@ function renderPrayer(){
       if(nx)setTimeout(function(){toast(msg);sc.tab=nx;render();window.scrollTo(0,0)},700);
     });
   }else{
-    document.getElementById("edTheme").onclick=function(){editTheme(p.k)};
-    document.getElementById("addD").onclick=function(){editDua(null,p.k)};
+    document.getElementById("addD").onclick=function(){topicF="fav";duaSeg=favs().length?"mine":"disc";go({name:"duas"})};
     app.querySelectorAll("[data-c]").forEach(function(b){b.onclick=function(){var id=b.dataset.c;LG.d[id]=LG.d[id]?0:1;save();vib(15);if(LG.d[id])autoFinish();if(!LG.done||!LG.d[id])render()}});
     app.querySelectorAll("[data-e]").forEach(function(b){b.onclick=function(){editDua(b.dataset.e)}});
     bindPeople();
@@ -1477,15 +1684,22 @@ function renderExtra(){
       :'<div class="tbox"><div class="ico">'+ic(e.i,22)+'</div><div class="t"><span style="color:var(--ink);font-size:14px;margin:0">'+esc(exT(e,"info"))+'</span></div></div>';
   if(e.prayLabel){var prd=!!LG.prayed;h+='<button class="row" id="prayed"><div class="check'+(prd?" on":"")+'">'+ic("check",16,2.4)+'</div><div class="t">'+esc(exT(e,"prayLabel"))+'</div></button>'}
   if(e.k==="accepted"){
-    h+='<div class="sec">'+ic("star",15)+L("My priority duas")+(du.some(function(d){return LG.d[d.id]})?'<button class="r" id="unchk">'+ic("reset",14)+L("Uncheck all")+'</button>':'')+'</div>';
-    if(!du.length)h+='<div class="empty"><div class="ico">'+ic("star",24)+'</div>'+L("Add the duas that matter most to you and make them at these moments.")+'</div>';
-    du.forEach(function(d){h+=duaCard(d,LG)});
-    h+='<button class="btn ghost" id="addD" style="margin:6px 0 4px">'+ic("plus",18,2)+L("Add priority duas")+'</button>';
-    h+='<div class="sec">'+L("When duas are answered")+'</div>';
-    ACCEPTED.forEach(function(a,i){var A=accT(i,a);h+='<div class="dk"><div class="duarow"><div class="mini" style="color:var(--accent)">'+ic(a.i,18)+'</div><div class="body"><b style="font-weight:600">'+esc(A.t)+'</b><div class="duanote" dir="auto" style="color:var(--ink);opacity:.8">'+esc(A.d)+'</div><div class="meta" style="margin-top:10px"><span class="tag">'+esc(srcT(a.r))+'</span></div></div></div></div>'});
+    var accH='<div class="sec">'+L("When duas are answered")+'</div>';
+    accH+='<div class="sec">'+ic("bell",14)+L("Remind me")+'</div><div class="grp">'+["adhan","tahajjud","friday","iftar"].map(function(k){var i=remInfo(k),on=S.rem.on&&!!S.rem.en[k];
+      return '<button class="row" data-ir="'+k+'"><div class="ico">'+ic(i.icon,18)+'</div><div class="t">'+esc(i.name)+'<small>'+esc(ptOn()||k==="adhan"?i.sub:i.sub)+'</small></div><div class="sw'+(on?" on":"")+'"></div></button>'}).join("")+'</div>'+
+      (ptOn()?'':'<div class="hint" style="text-align:start;margin:6px 4px 0">'+L("Choose your city in Settings so these times follow the real prayer times.")+'</div>')+'<div class="sec">'+L("The moments")+'</div>';
+    ACCEPTED.forEach(function(a,i){var A=accT(i,a);accH+='<div class="dk"><div class="duarow"><div class="mini" style="color:var(--accent)">'+ic(a.i,18)+'</div><div class="body"><b style="font-weight:600">'+esc(A.t)+'</b><div class="duanote" dir="auto" style="color:var(--ink);opacity:.8">'+esc(A.d)+'</div><div class="meta" style="margin-top:10px"><span class="tag">'+esc(srcT(a.r))+'</span></div></div></div></div>'});
+    var duH='<div class="sec">'+ic("star",15)+L("Your duas for these moments")+(du.some(function(d){return LG.d[d.id]})?'<button class="r" id="unchk">'+ic("reset",14)+L("Uncheck all")+'</button>':'')+'</div>'+
+      '<div class="hint" style="text-align:start;margin:-4px 4px 10px">'+L("Your own list, private to your phone. Make these duas when you reach one of these moments.")+'</div>';
+    if(!du.length)duH+='<div class="empty"><div class="ico">'+ic("star",24)+'</div>'+L("Add the duas that matter most to you and make them at these moments.")+'</div>';
+    du.forEach(function(d){duH+=duaCard(d,LG)});
+
+    var at=sc.at||(M?"duas":"times");
+    h+='<div class="seg"><button data-at="times" class="'+(at==="times"?"on":"")+'">'+L("The moments")+'</button><button data-at="duas" class="'+(at==="duas"?"on":"")+'">'+L("My duas")+' <small>'+du.length+'</small></button></div>';
+    h+=at==="times"?accH.replace(/^<div class="sec">[^<]*<\/div>/,""):duH;
   }else{
     var dl=e.k==="jawami"?jwList(e):e.dhikr;
-    if(dl.length){h+='<div class="sec">'+L("Adhkar & sunnah duas")+'</div>'+(e.k==="jawami"?lenSeg("jwLen",false):'')+'<div class="hint">'+L("Tap a card to count")+'</div>';dl.forEach(function(a){h+=dhikrCard(a,LG)})}
+    if(dl.length){h+='<div class="sec">'+L("Sunnah duas")+'</div>'+(e.k==="jawami"?lenSeg("jwLen",false):'')+'<div class="hint">'+L("Tap a card to count")+'</div>';dl.forEach(function(a){h+=dhikrCard(a,LG)})}
     h+='<div class="sec">'+L("My duas for {p}",{p:exT(e,"en")})+'</div>';
     if(!du.length)h+='<div class="empty">'+L("No personal duas yet.")+'</div>';
     du.forEach(function(d){h+=duaCard(d,LG)});
@@ -1498,17 +1712,24 @@ function renderExtra(){
   app.innerHTML=h;
   setFooter(LG.done?'<button class="btn soft" id="fin">'+ic("reset",18)+L("Mark as not done")+'</button>':'<button class="btn" id="fin">'+ic("check",18,2.2)+L(e.k==="accepted"?"I made my duas today":"Done for today")+'</button>');
   document.getElementById("back").onclick=back;
-  document.getElementById("fin").onclick=function(){LG.done=LG.done?0:1;save();if(LG.done){vib([30,60,30]);toast(L("Taqabbal Allah"));back()}else render()};
+  document.getElementById("fin").onclick=function(){mark(function(){go({name:"extra",k:e.k})});LG.done=LG.done?0:1;save();if(LG.done){vib([30,60,30]);toast(L("Taqabbal Allah"));back()}else{toast(L("Marked as not done"));render()}};
   var pb=document.getElementById("prayed");if(pb)pb.onclick=function(){LG.prayed=LG.prayed?0:1;save();vib(15);render()};
-  document.getElementById("addD").onclick=function(){editDua(null,e.k)};
+  var adB=document.getElementById("addD");if(adB)adB.onclick=function(){editDua(null,e.k)};
   bindCounters(LG);bindLen();
-  app.querySelectorAll("[data-c]").forEach(function(b){b.onclick=function(){var id=b.dataset.c;LG.d[id]=LG.d[id]?0:1;save();vib(15);render()}});
-  app.querySelectorAll("[data-ca]").forEach(function(b){b.onclick=function(){var LA=plog("accepted"),id=b.dataset.ca;LA.d[id]=LA.d[id]?0:1;save();vib(15);render()}});
+  app.querySelectorAll("[data-c]").forEach(function(b){b.onclick=function(){var id=b.dataset.c;mark();LG.d[id]=LG.d[id]?0:1;save();vib(15);toast(LG.d[id]?L("Done"):L("Unchecked"));render()}});
+  app.querySelectorAll("[data-ca]").forEach(function(b){b.onclick=function(){var LA=plog("accepted"),id=b.dataset.ca;mark();LA.d[id]=LA.d[id]?0:1;save();vib(15);toast(LA.d[id]?L("Done"):L("Unchecked"));render()}});
   app.querySelectorAll("[data-e]").forEach(function(b){b.onclick=function(){editDua(b.dataset.e)}});
-  var uc=document.getElementById("unchk");if(uc)uc.onclick=function(){LG.d={};save();render()};
+  var uc=document.getElementById("unchk");if(uc)uc.onclick=function(){mark();LG.d={};save();toast(L("Checks cleared"));render()};
+  app.querySelectorAll("[data-at]").forEach(function(b){b.onclick=function(){sc.at=b.dataset.at;render();window.scrollTo(0,0)}});
+  app.querySelectorAll("[data-ir]").forEach(function(b){b.onclick=function(){var k=b.dataset.ir;
+    function apply(){var on=!(S.rem.on&&S.rem.en[k]);if(on&&!S.rem.on)S.rem.on=true;S.rem.en[k]=on?1:0;save();resched();toast(on?L("Reminder on"):L("Reminder off"));var y=window.scrollY;render();window.scrollTo(0,y)}
+    if(!S.rem.on&&capOK())askPerm().then(function(ok){if(ok)apply();else permDialog()});else apply()}});
+  if((e.k==="accepted"&&(sc.at||(sc.m?"duas":"times"))==="duas")||e.k==="fav")showFab(function(){editDua(null,null)},L("Add a dua"));
+
 }
 
 /* ---------- PEOPLE TAB ---------- */
+var PICON_P={father:"user",mother:"heart",brothers:"users",sisters:"users",grand:"home",family:"family",friends:"users",teachers:"cap",asked:"hands",prophets:"star",sahaba:"sparkles",ummah:"globe",dead:"night"};
 var D1F="اللَّهُمَّ اغْفِرْ لَهَا وَارْحَمْهَا، وَعَافِهَا وَاعْفُ عَنْهَا، وَأَكْرِمْ نُزُلَهَا، وَوَسِّعْ مُدْخَلَهَا";
 var RELS=["Mother","Father","Brother","Sister","Spouse","Child","Friend","Family","Teacher","Colleague","Neighbour","Deceased"];
 var ASKS=["Health & shifa","Guidance & iman","Halal rizq","Success in studies","A righteous spouse","Ease in hardship","Righteous children","Protection","Forgiveness & mercy","Jannah al-Firdaws"];
@@ -1525,40 +1746,39 @@ function isDeceased(r){return /deceased|défunt|defunt/i.test(r||"")}
 function personCard(x,full){
   var LP=plog("people"),on=!!LP.d[x.id],dead=isDeceased(x.rel);
   return '<div class="dk'+(on?" done":"")+'"><div class="duarow">'+checkHtml(on,'data-pp="'+x.id+'"')+
-    '<div class="body"><div style="display:flex;align-items:center;gap:12px"><div class="av">'+esc(initials(x.name))+'</div>'+
-    '<div style="min-width:0"><div style="font-weight:600;font-size:16px" dir="auto">'+esc(x.name)+'</div><div style="font-size:13px;color:var(--mut)">'+[x.rel?esc(L(x.rel)):"",full?L("prayed {when}",{when:lastPrayed(x.id)}):""].filter(Boolean).join(" · ")+'</div></div></div>'+
+    '<div class="body"><div style="display:flex;align-items:center;gap:12px"><div class="av">'+(x.def?ic(PICON_P[x.def]||"heart",18):esc(initials(x.name)))+'</div>'+
+    '<div style="min-width:0"><div style="font-weight:600;font-size:16px" dir="auto">'+esc(personName(x))+'</div><div style="font-size:13px;color:var(--mut)">'+[x.rel?esc(L(x.rel)):"",full?L("prayed {when}",{when:lastPrayed(x.id)}):""].filter(Boolean).join(" · ")+'</div></div></div>'+
     ((x.c||[]).length?'<div>'+x.c.map(function(c){var C=DUA_LIB.filter(function(q){return q.c===c})[0];return C?'<span class="ptag">'+ic(C.i,13)+esc(catLabel(C,LANG))+'</span>':''}).join("")+'</div>':'')+
-    (x.ask?'<div class="duatxt" dir="auto" style="font-size:15px;margin-top:12px;line-height:1.6">'+esc(x.ask)+'</div>':'')+
+    (x.ask?'<div class="duatxt'+(isAr(x.ask)?" ar":"")+'" dir="auto" style="margin-top:12px">'+esc(x.ask)+'</div>':'')+
     (x.d||[]).map(function(id){var it=libItem(id);if(!it)return "";var ar=(id==="d1"&&x.g==="f")?D1F:it.ar;
       return '<div class="pdua">'+ar+(S.settings.tr?'<small>'+[libMeaning(it,LANG),srcT(it.r)].filter(Boolean).map(esc).join(" · ")+'</small>':'')+'</div>'}).join("")+
-    (dead&&(x.d||[]).indexOf("d1")<0?'<div class="pdua">'+(x.g==="f"?"اللَّهُمَّ اغْفِرْ لَهَا وَارْحَمْهَا، وَعَافِهَا وَاعْفُ عَنْهَا":"اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ، وَعَافِهِ وَاعْفُ عَنْهُ")+'</div>':'')+
+    (dead&&!x.def&&(x.d||[]).indexOf("d1")<0?'<div class="pdua">'+(x.g==="f"?"اللَّهُمَّ اغْفِرْ لَهَا وَارْحَمْهَا، وَعَافِهَا وَاعْفُ عَنْهَا":"اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ، وَعَافِهِ وَاعْفُ عَنْهُ")+'</div>':'')+
     (full&&x.p?'<div class="meta"><span class="tag">'+(x.p==="all"?L("After every prayer"):L("After {p}",{p:pName(x.p)}))+'</span></div>':'')+
     '</div><button class="mini" data-pe="'+x.id+'" aria-label="Edit">'+ic("edit",16)+'</button></div></div>';
 }
 function bindPeople(){
-  app.querySelectorAll("[data-pp]").forEach(function(b){b.onclick=function(){var LP=plog("people"),id=b.dataset.pp;LP.d[id]=LP.d[id]?0:1;save();vib(15);
-    if(LP.d[id]&&Math.random()<0.5)toast(L("The angel says: Amin, and the same for you"));render()}});
+  app.querySelectorAll("[data-pp]").forEach(function(b){b.onclick=function(){mark();var LP=plog("people"),id=b.dataset.pp;LP.d[id]=LP.d[id]?0:1;save();vib(15);
+    toast(LP.d[id]?L("The angel says: Amin, and the same for you"):L("Unchecked"));render()}});
   app.querySelectorAll("[data-pe]").forEach(function(b){b.onclick=function(){editPerson(b.dataset.pe)}});
 }
 function renderPeople(){
   var LP=plog("people"),n=S.people.length,d=S.people.filter(function(x){return LP.d[x.id]}).length;
-  var h=hdr(LANG==="ar"?"بظهر الغيب":"Bi dhahr al-ghayb",L("People"),n?L("{d} of {n} prayed for today",{d:d,n:n}):L("Pray for those you love"),'<button class="ibtn acc" id="addP" aria-label="Add">'+ic("plus",22,2)+'</button>');
-  h+='<div class="qa"><button id="askR"><div class="ico">'+ic("plane",18)+'</div>'+L("Ask for requests")+'<small>'+L("Send your link. They choose what to pray for.")+'</small></button><button id="impR"><div class="ico">'+ic("clipboard",18)+'</div>'+L("Add a request")+'<small>'+L("Paste the message they sent back.")+'</small></button></div>';
+  var h=hdr(LANG==="ar"?"بظهر الغيب":"Bi dhahr al-ghayb",L("People"),n?L("{d} of {n} prayed for today",{d:d,n:n}):L("Pray for those you love"),'');
+  h+='<div class="qa"><button id="askR"><div class="ico">'+ic("plane",18)+'</div>'+L("Ask for requests")+'<small>'+L("Send a short message. They reply with their duas.")+'</small></button><button id="impR"><div class="ico">'+ic("clipboard",18)+'</div>'+L("Add a request")+'<small>'+L("Write their name and paste their reply.")+'</small></button></div>';
   h+='<div class="tbox gold"><div class="ico">'+ic("hands",22)+'</div><div class="t"><span style="color:var(--ink);font-size:14px;margin:0">'+L("No Muslim prays for his brother in his absence except that the angel says: Amin, and the same for you. (Muslim)")+'</span></div></div>';
   if(!n)h+='<div class="empty"><div class="ico">'+ic("users",24)+'</div>'+L("Add the people you want to pray for: their name, how they are linked to you, and what you ask Allah for them.")+'</div>';
   S.people.forEach(function(x){h+=personCard(x,true)});
   if(n)h+='<button class="btn'+(d>=n?" soft":"")+'" id="allP" style="margin-top:6px">'+ic(d>=n?"reset":"check",18,2)+L(d>=n?"Reset today":"I prayed for all of them")+'</button>';
-  h+='<button class="btn ghost" id="addP2" style="margin-top:10px">'+ic("plus",18,2)+L("Add a person")+'</button>';
+
   app.innerHTML=h;
-  document.getElementById("addP").onclick=function(){editPerson(null)};
-  document.getElementById("addP2").onclick=function(){editPerson(null)};
+  showFab(function(){editPerson(null)},L("Add a person"));
   document.getElementById("askR").onclick=shareRequest;
   document.getElementById("impR").onclick=function(){importRequest("")};
-  var ab=document.getElementById("allP");if(ab)ab.onclick=function(){if(d>=n){LP.d={}}else{S.people.forEach(function(x){LP.d[x.id]=1});vib([30,60,30]);toast(L("Taqabbal Allah"))}save();render()};
+  var ab=document.getElementById("allP");if(ab)ab.onclick=function(){mark();if(d>=n){LP.d={};toast(L("Checks cleared"))}else{S.people.forEach(function(x){LP.d[x.id]=1});vib([30,60,30]);toast(L("Taqabbal Allah"))}save();render()};
   bindPeople();
 }
 function editPerson(id){
-  var x=id?S.people.filter(function(q){return q.id===id})[0]:{name:"",rel:"",ask:"",p:"",g:"m"},sel=x.p||"",gen=x.g||"m",picked=(x.d||[]).slice();
+  var x=id?S.people.filter(function(q){return q.id===id})[0]:{name:"",rel:"",ask:"",p:"",g:"m"},xn=id?personName(x):"",sel=x.p||"",gen=x.g||"m",picked=(x.d||[]).slice();
   var relChips=RELS.map(function(r){return '<button class="chip" data-rel="'+esc(L(r))+'">'+esc(L(r))+'</button>'}).join("");
   var askChips=ASKS.map(function(r){return '<button class="chip" data-ask="'+esc(L(r))+'">'+ic("plus",14)+esc(L(r))+'</button>'}).join("");
   var pChips='<button class="chip'+(sel===""?" on":"")+'" data-k="">'+L("Only in People")+'</button>'+PRAYERS.map(function(p){return '<button class="chip'+(sel===p.k?" on":"")+'" data-k="'+p.k+'">'+ic(PICON[p.k],15)+pName(p.k)+'</button>'}).join("")+'<button class="chip'+(sel==="all"?" on":"")+'" data-k="all">'+L("Every prayer")+'</button>';
@@ -1566,12 +1786,12 @@ function editPerson(id){
   var acts=[{label:L("Cancel")},{label:L("Save"),cls:"pri",fn:function(ov){
     var nm=ov.querySelector("#pN").value.trim();if(!nm){ov.querySelector("#pN").focus();return false}
     var o={name:nm,rel:ov.querySelector("#pR").value.trim(),ask:ov.querySelector("#pA").value.trim(),p:sel,g:gen,d:picked,c:x.c||[]};
-    if(id){x.name=o.name;x.rel=o.rel;x.ask=o.ask;x.p=o.p;x.g=o.g;x.d=o.d}else{o.id=uid();S.people.push(o)}
+    if(id){if(nm!==xn){x.name=nm;x.custom=1}x.rel=o.rel;x.ask=o.ask;x.p=o.p;x.g=o.g;x.d=o.d}else{o.id=uid();S.people.push(o)}
     save();toast(id?L("Updated"):L("{n} added",{n:nm}));render();
   }}];
-  if(id)acts.unshift({label:L("Delete"),cls:"del",fn:function(){setTimeout(function(){confirmBox(L("Remove {n}?",{n:x.name}),L("They will be removed from your list."),L("Remove"),function(){S.people=S.people.filter(function(q){return q.id!==id});save();render()})},50)}});
+  if(id)acts.unshift({label:L("Delete"),cls:"del",fn:function(){setTimeout(function(){confirmBox(L("Remove {n}?",{n:xn}),L("They will be removed from your list."),L("Remove"),function(){mark();S.people=S.people.filter(function(q){return q.id!==id});save();toast(L("Removed from your list"));render()})},50)}});
   dialog({title:id?L("Edit person"):L("Add a person"),
-    body:'<label>'+L("Name")+'</label><input id="pN" dir="auto" placeholder="'+L("e.g. Yassine")+'" value="'+esc(x.name)+'"><div class="chips" id="pG" style="margin-top:8px"><button class="chip'+(gen==="m"?" on":"")+'" data-g="m">'+L("He")+'</button><button class="chip'+(gen==="f"?" on":"")+'" data-g="f">'+L("She")+'</button></div>'+
+    body:'<label>'+L("Name")+'</label><input id="pN" dir="auto" placeholder="'+L("e.g. Yassine")+'" value="'+esc(xn)+'"><div class="chips" id="pG" style="margin-top:8px"><button class="chip'+(gen==="m"?" on":"")+'" data-g="m">'+L("He")+'</button><button class="chip'+(gen==="f"?" on":"")+'" data-g="f">'+L("She")+'</button></div>'+
       '<label>'+L("Link between you")+'</label><input id="pR" dir="auto" placeholder="'+L("e.g. Childhood friend")+'" value="'+esc(L(x.rel))+'"><div class="chips" style="margin-top:8px">'+relChips+'</div>'+
       '<label>'+L("What to pray for")+'</label><textarea id="pA" dir="auto" placeholder="'+L("e.g. Shifa from his illness, success in his new job…")+'">'+esc(x.ask)+'</textarea><div class="chips" style="margin-top:8px">'+askChips+'</div>'+
       '<label>'+L("Ready duas for them")+'</label><button class="btn soft" id="pickD" type="button">'+ic("book",18)+'<span id="pickL">'+pickLbl()+'</span></button>'+
@@ -1616,59 +1836,63 @@ function copyText(t,okMsg){
   function fb(){var ta=document.createElement("textarea");ta.value=t;ta.style.position="fixed";ta.style.opacity="0";document.body.appendChild(ta);ta.select();try{document.execCommand("copy");ok()}catch(e){toast(L("Couldn't copy"))}ta.remove()}
   try{navigator.clipboard.writeText(t).then(ok,fb)}catch(e){fb()}
 }
+function inviteText(){
+  var me=(S.me&&S.me.name)||"";
+  return L("Assalamu alaykum! I'd love to include you in my duas.")+"\n\n"+L("What are the 2 or 3 things you want most? Write them as a dua, one per line, so I can say it exactly as you wrote it. For example:")+"\n"+L("O Allah, grant me success in my exams")+"\n"+"اللهم ارزقني الزوج الصالح"+(me?"\n\n— "+me:"");
+}
 function shareRequest(){
-  S.me=S.me||{name:"",phone:"",url:""};
-  function invite(){return L("Assalamu alaykum! I'd love to include you in my duas. Tell me what you'd like me to pray for (it takes one minute):")+"\n"+reqLink()}
+  S.me=S.me||{name:""};
   dialog({title:L("Ask for dua requests"),
-    body:'<p>'+L("Send your link to friends and family. They choose up to 3 topics and 3 duas, or write a few words, then send it back to you on WhatsApp. Then tap Add a request and paste it.")+'</p>'+
-      '<label>'+L("Your form link")+'</label><input id="mU" inputmode="url" value="'+esc(S.me.url||"")+'" placeholder="https://yourname.github.io/wird/request.html">'+
-      '<div class="hint" style="text-align:left;margin:6px 2px 0">'+L("Your own page on GitHub Pages. Paste its address here once.")+'</div>'+
-      '<label>'+L("Your name · shown to them")+'</label><input id="mN" value="'+esc(S.me.name)+'" placeholder="'+L("e.g. Ilyes")+'">'+
-      '<label>'+L("Your WhatsApp number · optional")+'</label><input id="mP" inputmode="tel" value="'+esc(S.me.phone)+'" placeholder="+33 6 12 34 56 78">'+
-      '<label>'+L("Your link")+'</label><div class="linkbox" id="mL"></div>'+
-      '<button class="btn" id="mC" type="button" style="margin-top:14px">'+ic("clipboard",18)+L("Copy invite message")+'</button>'+
-      '<a class="btn soft" id="mW" target="_blank" rel="noopener" style="margin-top:8px">'+ic("plane",18)+L("Share on WhatsApp")+'</a>',
+    body:'<p>'+L("Send this message on WhatsApp. They reply with 2 or 3 duas, written their way. Then tap Add a request, write their name and paste their reply.")+'</p>'+
+      '<label>'+L("Your name · optional")+'</label><input id="mN" value="'+esc(S.me.name||"")+'" placeholder="'+L("e.g. Ilyes")+'">'+
+      '<label>'+L("The message")+'</label><div class="linkbox" id="mL" style="white-space:pre-wrap;color:var(--ink);font-size:13px;line-height:1.5"></div>'+
+      '<a class="btn" id="mW" target="_blank" rel="noopener" style="margin-top:14px">'+ic("plane",18)+L("Share on WhatsApp")+'</a>'+
+      '<button class="btn soft" id="mC" type="button" style="margin-top:8px">'+ic("clipboard",18)+L("Copy invite message")+'</button>',
     actions:[{label:L("Close")}],
     onOpen:function(ov){
-      function upd(){S.me.url=ov.querySelector("#mU").value.trim();S.me.name=ov.querySelector("#mN").value.trim();S.me.phone=ov.querySelector("#mP").value.trim();save();
-        var lk=reqLink(),ok=!!lk;ov.querySelector("#mL").textContent=lk||L("Add your form link first.");
-        var w=ov.querySelector("#mW");w.href=ok?"https://wa.me/?text="+encodeURIComponent(invite()):"#";w.style.opacity=ok?"":".45";w.style.pointerEvents=ok?"":"none";
-        ov.querySelector("#mC").style.opacity=ok?"":".45"}
-      ["#mU","#mN","#mP"].forEach(function(s){ov.querySelector(s).oninput=upd});upd();
-      ov.querySelector("#mC").onclick=function(){if(!reqLink()){ov.querySelector("#mU").focus();return}copyText(invite(),L("Invite copied. Paste it in a chat"))};
+      function upd(){S.me.name=ov.querySelector("#mN").value.trim();save();var t=inviteText();ov.querySelector("#mL").textContent=t;ov.querySelector("#mW").href="https://wa.me/?text="+encodeURIComponent(t)}
+      ov.querySelector("#mN").oninput=upd;upd();
+      ov.querySelector("#mC").onclick=function(){copyText(inviteText(),L("Invite copied. Paste it in a chat"))};
     }});
+}
+function parseReply(t){
+  var lines=(t||"").split(/\n+/).map(function(x){return x.replace(/^\s*(?:[-•*·]|\d+[.)-])\s*/,"").trim()}).filter(Boolean);
+  return {c:[],a:lines.slice(0,5).join("\n")};
 }
 function parseRequest(t){
   var m=(t||"").match(/\[WIRD:([A-Za-z0-9+\/=]+)\]/);
   if(m){var o=decReq(m[1]);if(o&&o.n)return o}
-  var n=(t.match(/(?:Name|Nom|الاسم)\s*:\s*([^\n(]+)/)||[])[1];
-  if(!n)return null;
-  return {n:n.trim(),g:/\((she|elle|أنثى)\)/.test(t)?"f":"m",r:((t.match(/(?:Link|Lien|الصلة)\s*:\s*(.+)/)||[])[1]||"").trim(),c:[],d:[],a:((t.match(/(?:In my words|Avec mes mots|بكلماتي)\s*:\s*([\s\S]*?)(\n\n|$)/)||[])[1]||"").trim()};
+  return null;
 }
 function importRequest(prefill){
+  var gen="m";
   dialog({title:L("Add a request"),
-    body:'<p>'+L("Paste the message your friend sent you. The app reads it and creates their card.")+'</p><textarea id="rq" placeholder="'+L("Paste the whole message here…")+'" style="min-height:160px">'+esc(prefill)+'</textarea><div id="rqP"></div>',
+    body:'<label>'+L("Name")+'</label><input id="rN" dir="auto" placeholder="'+L("e.g. Yassine")+'"><div class="chips" style="margin-top:8px"><button class="chip on" data-g="m">'+L("He")+'</button><button class="chip" data-g="f">'+L("She")+'</button></div>'+
+      '<label>'+L("Their reply")+'</label><textarea id="rq" dir="auto" placeholder="'+L("Paste their duas here…")+'" style="min-height:110px">'+esc(prefill)+'</textarea><div id="rqP"></div>',
     actions:[{label:L("Cancel")},{label:L("Add"),cls:"pri",fn:function(ov){
-      var o=parseRequest(ov.querySelector("#rq").value);
-      if(!o){ov.querySelector("#rqP").innerHTML='<p class="danger" style="margin-top:10px">'+L("This message has no request in it. Paste the whole message, including the code at the end.")+'</p>';return false}
+      var raw=ov.querySelector("#rq").value,code=parseRequest(raw),nm=ov.querySelector("#rN").value.trim();
+      var o=code||{n:nm,g:gen,r:"",c:parseReply(raw).c,d:[],a:parseReply(raw).a};
+      if(code&&nm)o.n=nm;
+      if(!o.n){ov.querySelector("#rN").focus();return false}
       var cats=(o.c||[]).filter(function(c){return DUA_LIB.some(function(q){return q.c===c})}).slice(0,MAX_PICK);
       var ds=(o.d||[]).filter(function(i){return libItem(i)}).slice(0,MAX_PICK);
       var ex=S.people.filter(function(x){return x.name.toLowerCase()===o.n.toLowerCase()})[0];
-      if(ex){ex.c=cats.length?cats:(ex.c||[]);ex.d=ds.length?ds:(ex.d||[]);if(o.a)ex.ask=o.a;if(o.r)ex.rel=o.r;ex.g=o.g||ex.g;toast(L("{n}'s request updated",{n:ex.name}))}
+      if(ex){ex.c=cats.length?cats:(ex.c||[]);ex.d=ds.length?ds:(ex.d||[]);if(o.a)ex.ask=o.a.slice(0,400);if(o.r)ex.rel=o.r;ex.g=o.g||ex.g;toast(L("{n}'s request updated",{n:ex.name}))}
       else{S.people.push({id:uid(),name:o.n,g:o.g||"m",rel:o.r||"",ask:(o.a||"").slice(0,400),c:cats,d:ds,p:""});toast(L("{n} added",{n:o.n}))}
       save();go({name:"people"});
     }}],
     onOpen:function(ov){var ta=ov.querySelector("#rq");
-      ta.oninput=function(){var o=parseRequest(ta.value),P=ov.querySelector("#rqP");
-        if(!o){P.innerHTML="";return}
-        P.innerHTML='<div class="dk" style="margin-top:12px"><div style="display:flex;gap:12px;align-items:center"><div class="av">'+esc(initials(o.n))+'</div><div><b>'+esc(o.n)+'</b><div style="font-size:13px;color:var(--mut)">'+(o.r?esc(o.r)+' · ':'')+L("{c} topics · {d} duas",{c:Math.min((o.c||[]).length,MAX_PICK),d:Math.min((o.d||[]).length,MAX_PICK)})+'</div></div></div></div>'};
-      if(prefill)ta.oninput();else setTimeout(function(){ta.focus()},250);
+      ov.querySelectorAll("[data-g]").forEach(function(c){c.onclick=function(){gen=c.dataset.g;ov.querySelectorAll("[data-g]").forEach(function(q){q.classList.toggle("on",q===c)})}});
+      ta.oninput=function(){var P=ov.querySelector("#rqP"),code=parseRequest(ta.value),r=code?{c:code.c||[],a:code.a||""}:parseReply(ta.value);
+        if(code&&code.n&&!ov.querySelector("#rN").value)ov.querySelector("#rN").value=code.n;
+        P.innerHTML=(r.c.length||r.a)?'<div style="margin-top:10px">'+r.c.map(function(c){var C=DUA_LIB.filter(function(q){return q.c===c})[0];return '<span class="ptag">'+ic(C.i,13)+esc(catLabel(C,LANG))+'</span>'}).join("")+(r.a?'<div class="duanote" dir="auto" style="color:var(--ink)">'+esc(r.a)+'</div>':'')+'</div>':''};
+      if(prefill)ta.oninput();setTimeout(function(){ov.querySelector("#rN").focus()},250);
     }});
 }
 
 /* ---------- dialogs: dua & theme ---------- */
-function editDua(id,k){
-  var d=id?S.duas.filter(function(x){return x.id===id})[0]:{text:"",note:"",p:k||"fajr"};
+function editDua(id,k,pre){
+  var d=id?S.duas.filter(function(x){return x.id===id})[0]:{text:pre?pre.text:"",note:"",p:k||"fajr"};
   var sel=d.p,multi=false,mode="one",sug=[];
   var chips=PRAYERS.map(function(p){return '<button class="chip'+(sel===p.k?" on":"")+'" data-k="'+p.k+'">'+ic(PICON[p.k],15)+pName(p.k)+'</button>'}).join("")+
     '<button class="chip'+(sel==="all"?" on":"")+'" data-k="all">'+ic("reset",15)+L("Every prayer")+'</button>'+
@@ -1682,12 +1906,12 @@ function editDua(id,k){
     if(id){if(n!==noteOf(d)){d.note=n;delete d.lib}d.text=t;d.p=sel}
     else if(multi){var lines=t.split(/\n+/).map(function(x){return x.replace(/^\s*(?:[-•*·]|\d+[.)-])\s*/,"").trim()}).filter(Boolean);
       cnt=lines.length;lines.forEach(function(x){S.duas.push({id:uid(),text:x,note:"",p:sel})})}
-    else{S.duas.push({id:uid(),text:t,note:n,p:sel})}
+    else{var nd={id:uid(),text:t,note:n,p:sel};if(pre&&pre.disc&&t===pre.text)nd.disc=pre.disc;S.duas.push(nd)}
     save();resched();toast(id?L("Dua updated"):L(cnt>1?"{n} duas added":"Dua added",{n:cnt}));render();
   }}];
   if(id)acts.unshift({label:L("Delete"),cls:"del",fn:function(){
     setTimeout(function(){confirmBox(L("Delete this dua?"),L("It will be removed from your wird."),L("Delete"),function(){
-      S.duas=S.duas.filter(function(x){return x.id!==id});save();resched();render()})},50);
+      mark();S.duas=S.duas.filter(function(x){return x.id!==id});save();resched();toast(L("Dua deleted"));render()})},50);
   }});
   dialog({title:id?L("Edit dua"):L("New dua"),
     body:(id?'':'<div class="seg" style="position:static;box-shadow:none"><button class="on" data-m="one">'+ic("edit",15)+L("Write")+'</button><button data-m="sug">'+ic("sparkles",15)+L("Suggested")+'</button><button data-m="list">'+ic("list",15)+L("List")+'</button></div>')+
@@ -1757,16 +1981,16 @@ function renderSettings(){
   h+='<div class="sec">'+L("Text size")+'</div><div class="seg" style="position:static;box-shadow:none"><button data-sz="s" class="'+(S.settings.size==="s"?"on":"")+'" style="font-size:13px">A · '+L("Small")+'</button><button data-sz="m" class="'+(!S.settings.size||S.settings.size==="m"?"on":"")+'">A · '+L("Normal")+'</button><button data-sz="l" class="'+(S.settings.size==="l"?"on":"")+'" style="font-size:16px">A · '+L("Large")+'</button></div>';
   h+='<div class="sec">'+L("Appearance")+'</div><div class="seg" style="position:static;box-shadow:none"><button data-th="0" class="'+(!S.settings.dark?"on":"")+'">'+ic("sun",16)+L("Light")+'</button><button data-th="1" class="'+(S.settings.dark?"on":"")+'">'+ic("moon",16)+L("Dark")+'</button></div>';
   h+='<div class="sec">'+L("Wird content")+'</div><div class="grp">'+
-    swRow("sSm","sun",LANG==="ar"?"أذكار الصباح والمساء":"Adhkar as-Sabah & al-Masaa",L("Morning after Fajr · evening after Asr"),S.settings.sm)+
-    swRow("sNw","bed",LANG==="ar"?"أذكار النوم":"Adhkar an-Nawm",L("Bedtime adhkar after Isha"),S.settings.nawm)+
     swRow("sTr","info",L("Translations & notes"),L("Meaning under each dhikr and dua"),S.settings.tr)+
-    swRow("sVb","count",L("Vibration"),L("Light buzz on each count"),S.settings.vib)+
+    swRow("sVb","count",L("Vibration"),L("Light buzz when you check a dua"),S.settings.vib)+
     swRow("sFx","sparkles",L("Living background"),L("Twinkling stars and drifting leaves"),S.settings.fx!==false)+'</div>';
   h+=ptSection();h+=remHtml();
-  h+='<div class="sec">'+L("Life area for each prayer")+'</div><div class="grp">'+PRAYERS.map(function(p){var th=S.themes[p.k];
+  if(0)h+='<div class="sec">'+L("Life area for each prayer")+'</div><div class="grp">'+PRAYERS.map(function(p){var th=S.themes[p.k];
     return '<button class="row" data-edth="'+p.k+'"><div class="ico">'+ic(th.i,18)+'</div><div class="t">'+pName(p.k)+' · '+esc(themeT(p.k))+'<small>'+esc(themeS(p.k))+'</small></div><span class="chev">'+ic("edit",16)+'</span></button>'}).join("")+'</div>';
   h+='<div class="sec">'+L("Your journey")+'</div><div class="grp"><div class="row"><div class="ico">'+ic("flame",18)+'</div><div class="t">'+L("{s} day streak · best {b}",{s:streak(),b:best()})+'<small>'+L("{d} duas · {p} people",{d:S.duas.length,p:S.people.length})+'</small></div></div></div>';
   h+='<div class="sec">'+L("Data")+'</div><div class="grp"><button class="row" id="intro"><div class="ico">'+ic("info",18)+'</div><div class="t">'+L("How the app works")+'</div></button>'+
+    '<button class="row" id="bkp"><div class="ico">'+ic("clipboard",18)+'</div><div class="t">'+L("Back up my data")+'<small>'+L("Copy a code to keep your duas and people safe")+'</small></div></button>'+
+    '<button class="row" id="rst"><div class="ico">'+ic("reset",18)+'</div><div class="t">'+L("Restore a backup")+'</div></button>'+
     '<button class="row" id="rDay"><div class="ico">'+ic("reset",18)+'</div><div class="t">'+L("Reset today's progress")+'</div></button>'+
     '<button class="row" id="rAll"><div class="ico">'+ic("trash",18)+'</div><div class="t danger">'+L("Erase everything")+'<small>'+L("Duas, people, life areas and history")+'</small></div></button></div>';
   app.innerHTML=h;
@@ -1776,8 +2000,6 @@ function renderSettings(){
   document.getElementById("sTr").onclick=function(){S.settings.tr=!S.settings.tr;save();render()};
   document.getElementById("sFx").onclick=function(){S.settings.fx=S.settings.fx===false;save();render()};
   document.getElementById("sVb").onclick=function(){S.settings.vib=!S.settings.vib;save();render()};
-  document.getElementById("sNw").onclick=function(){S.settings.nawm=!S.settings.nawm;save();resched();render()};
-  document.getElementById("sSm").onclick=function(){S.settings.sm=!S.settings.sm;save();resched();render()};
   document.getElementById("remOn").onclick=function(){
     if(S.rem.on){S.rem.on=false;save();scheduleAll();render();return}
     if(capOK()){askPerm().then(function(ok){if(!ok){permDialog();return}S.rem.on=true;save();scheduleAll();render();toast(L("Reminders on"))})}
@@ -1789,10 +2011,18 @@ function renderSettings(){
   var tb=document.getElementById("remTest");if(tb)tb.onclick=testNotif;bindPt();
   app.querySelectorAll("[data-edth]").forEach(function(b){b.onclick=function(){editTheme(b.dataset.edth)}});
   document.getElementById("intro").onclick=showIntro;
-  document.getElementById("rDay").onclick=function(){confirmBox(L("Reset today?"),L("All counters and checks for today will be cleared."),L("Reset"),function(){delete S.log[dkey()];save();toast(L("Today reset"))})};
-  document.getElementById("rAll").onclick=function(){confirmBox(L("Erase everything?"),L("This deletes your duas, people, life areas and streak history. It can't be undone."),L("Erase"),function(){var lg=S.settings.lang;S=fresh();S.seenIntro=1;S.userList1=1;S.settings.lang=lg;save();go({name:"today"})})};
+  document.getElementById("bkp").onclick=function(){var code="WIRD-BACKUP:"+btoa(unescape(encodeURIComponent(JSON.stringify(S))));
+    dialog({title:L("Back up my data"),body:'<p>'+L("Copy this code and keep it somewhere safe (for example in a message to yourself). It contains all your duas, people and settings.")+'</p><textarea readonly style="min-height:110px;font-size:11px;direction:ltr">'+code+'</textarea>',
+      actions:[{label:L("Close")},{label:L("Copy"),cls:"pri",fn:function(){copyText(code,L("Backup copied"));return false}}]})};
+  document.getElementById("rst").onclick=function(){
+    dialog({title:L("Restore a backup"),body:'<p>'+L("Paste your backup code. It replaces everything currently in the app.")+'</p><textarea id="rsT" style="min-height:110px;font-size:11px;direction:ltr" placeholder="WIRD-BACKUP:…"></textarea>',
+      actions:[{label:L("Cancel")},{label:L("Restore"),cls:"pri",fn:function(ov){var v=ov.querySelector("#rsT").value.trim().replace(/^WIRD-BACKUP:/,"");
+        try{var o=JSON.parse(decodeURIComponent(escape(atob(v))));if(!o||!o.duas)throw 0;S=o;load2();save();resched();go({name:"today"});toast(L("Backup restored"))}catch(e){toast(L("This code is not a valid backup"));return false}}}]})};
+  document.getElementById("rDay").onclick=function(){confirmBox(L("Reset today?"),L("All counters and checks for today will be cleared."),L("Reset"),function(){mark();delete S.log[dkey()];save();toast(L("Today reset"));render()})};
+  document.getElementById("rAll").onclick=function(){confirmBox(L("Erase everything?"),L("This deletes your duas, people, life areas and streak history. It can't be undone."),L("Erase"),function(){var lg=S.settings.lang;S=fresh();S.seenIntro=1;S.userList1=1;S.settings.lang=lg;addDefPeople();migrateTopics();save();go({name:"today"})})};
 }
 
+function load2(){S.settings=S.settings||{};S.log=S.log||{};S.duas=S.duas||[];S.people=S.people||[];if(!S.pt)S.pt=JSON.parse(JSON.stringify(PT_DEF));if(!S.rem)S.rem=JSON.parse(JSON.stringify(REM_DEF))}
 /* ---------- first launch ---------- */
 function showIntro(){
   dialog({title:L("Welcome to Wird"),
@@ -1806,9 +2036,23 @@ function showIntro(){
     onOpen:function(ov){ov.querySelectorAll("[data-lg]").forEach(function(b){b.onclick=function(){S.settings.lang=b.dataset.lg;save();layer.innerHTML="";render();showIntro()}})}});
 }
 
+/* ---------- Palestine & Sudan ---------- */
+REM_KEYS.push("pal");REM_DAILY.push("pal");REM_DEF.t.pal="20:30";REM_DEF.en.pal=1;
+var PAL_DUA="اللهم انصر إخواننا المستضعفين في فلسطين والسودان، وكن لهم عونًا ونصيرًا، اللهم أطعم جائعهم، واسقِ عطشانهم، واكسُ عاريهم، واشفِ جرحاهم ومرضاهم، وارحم شهداءهم، وآمِن روعاتهم، وفرّج كربهم عاجلًا غير آجل";
+function _flagPS(h){var w=Math.round(h*2);return '<svg width="'+w+'" height="'+h+'" viewBox="0 0 6 3" aria-label="Palestine"><rect width="6" height="1" fill="#111"/><rect y="1" width="6" height="1" fill="#fff"/><rect y="2" width="6" height="1" fill="#149954"/><path d="M0 0L2 1.5 0 3z" fill="#E4312B"/></svg>'}
+function _flagSD(h){var w=Math.round(h*2);return '<svg width="'+w+'" height="'+h+'" viewBox="0 0 6 3" aria-label="Sudan"><rect width="6" height="1" fill="#D21034"/><rect y="1" width="6" height="1" fill="#fff"/><rect y="2" width="6" height="1" fill="#111"/><path d="M0 0L2 1.5 0 3z" fill="#007229"/></svg>'}
+function palCard(){var LG=plog("pal");if(LG.done)return "";
+  return '<div class="pal"><div class="t"><div class="kick">'+L("Palestine · Sudan")+'</div><b>'+L("Pray for Palestine and Sudan")+'</b><div class="pdu" id="palD" dir="rtl">'+PAL_DUA+'</div><button class="pmore" id="palM">'+L("Read the whole dua")+'</button></div>'+
+    '<button class="check" id="palC" aria-label="Done">'+ic("check",16,2.4)+'</button></div>'}
+function bindPal(){
+  var d=document.getElementById("palD"),m=document.getElementById("palM");
+  if(d)d.onclick=m.onclick=function(){d.classList.toggle("open");m.style.display=d.classList.contains("open")?"none":""};
+  var b=document.getElementById("palC");if(b)b.onclick=function(){mark();var LG=plog("pal");LG.done=1;save();vib([30,60,30]);b.classList.add("on");
+    var card=b.closest(".pal");card.classList.add("bye");toast(L("Amin. May Allah accept it."));setTimeout(render,650)};
+}
 /* ---------- Short / Full lists ---------- */
 var SM_SHORT={sm_mulk:1,sm_sayyid:1,sm_afini:1,sm_hasbi:1,sm_bism:1,sm_radit:1,sm_kalimat:1,sm_quls:1};
-var JW_SHORT={jw0:1,jw1:1,jw2:1,jw3:1,jw5:1,jw6:1,jw8:1,jw13:1};
+var JW_SHORT={jw0:1,jw1:1,jw2:1,jw3:1,jw5:1,jw6:1,jw8:1,jw26:1,jw13:1};
 function smFor(k){
   if(k==="isha"){if(!S.settings.nawm)return [];return NAWM.map(function(a){return {id:a.id,ar:a.ar,tr:a.tr,n:a.n,src:a.src,long:a.long}})}
   if(!S.settings.sm)return [];
@@ -1832,9 +2076,10 @@ function remInfo(k){
   if(k==="tahajjud")return {icon:"night",name:L("Last third of the night"),sub:L("Tahajjud · daily"),title:L("Last third of the night"),body:L("Allah answers those who call"),go:{x:"tahajjud"}};
   if(k==="friday")return {icon:"clock",name:L("Friday hour"),sub:L("Every Friday, before Maghrib"),title:L("Friday hour"),body:L("Your priority duas"),go:{x:"accepted",m:"friday"}};
   if(k==="iftar")return {icon:"utensils",name:L("Iftar · Mon & Thu"),sub:L("Sunnah fasts, before Maghrib"),title:L("Before iftar"),body:L("The fasting person's dua"),go:{x:"accepted",m:"iftar"}};
+  if(k==="pal")return {icon:"globe",name:L("Palestine · Sudan"),sub:L("Every evening"),title:L("Palestine · Sudan"),body:L("A dua for them"),go:{home:1}};
   if(k==="adhan")return {icon:"adhan",name:L("Between adhan & iqama"),sub:L("At each adhan"),title:L("Adhan · istijaba"),body:L("Your priority duas"),go:{x:"accepted",m:"adhan"}};
   var n=duasFor(k).length;
-  return {icon:PICON[k],name:pName(k),sub:themeT(k),title:pName(k)+" · "+themeT(k),body:L("Adhkar + {n} duas",{n:n}),go:{k:k,tab:"adhkar"}};
+  return {icon:PICON[k],name:pName(k),sub:L("{n} duas",{n:n}),title:L("{p} · your wird",{p:pName(k)}),body:L("{n} duas",{n:n}),go:{k:k,tab:"adhkar"}};
 }
 function addMin(d,m){return new Date(d.getTime()+m*60000)}
 function atHM(date,s){var p=(s||"12:00").split(":");var d=new Date(date.getFullYear(),date.getMonth(),date.getDate(),+p[0],+p[1],0,0);return d}
@@ -1857,6 +2102,7 @@ function remTime(k,date,pk){
   if(k==="friday")return r.fridayHour;
   if(k==="iftar")return addMin(r.maghrib,-15);
   if(k==="nawm")return atHM(date,S.rem.t.nawm);
+  if(k==="pal")return addMin(r.isha,(iq.isha||15)+25);
   return atHM(date,S.rem.t[k]);
 }
 var DAYS_AHEAD=10;
@@ -1866,7 +2112,7 @@ function scheduleAll(){
   return ln.getPending().then(function(p){var ids=(p&&p.notifications||[]).map(function(n){return {id:n.id}});
     return ids.length?ln.cancel({notifications:ids}):null}).catch(function(){}).then(function(){
     if(!S.rem.on)return;
-    try{ln.createChannel({id:"wird",name:"Wird",description:"Adhkar & duas",importance:3,visibility:1,lights:true,lightColor:"#4E6B57",vibration:true})}catch(e){}
+    try{ln.createChannel({id:"wird",name:"Wird",description:"Duas",importance:3,visibility:1,lights:true,lightColor:"#4E6B57",vibration:true})}catch(e){}
     var list=[],now=Date.now(),base=new Date();
     for(var d=0;d<DAYS_AHEAD;d++){
       var day=new Date(base.getFullYear(),base.getMonth(),base.getDate()+d,12);
@@ -1945,10 +2191,188 @@ function methodDialog(){
     }});
 }
 
+/* ---------- duas by topic + favorites ---------- */
+var TOPICS=DUA_LIB.map(function(c){return {k:c.c,i:c.i}}).concat([{k:"ummah",i:"globe"},{k:"other",i:"heart"}]);
+function topicLabel(k){var c=DUA_LIB.filter(function(q){return q.c===k})[0];if(c)return catLabel(c,LANG);return k==="ummah"?L("Ummah"):L("Other")}
+function topicIcon(k){var t=TOPICS.filter(function(x){return x.k===k})[0];return t?t.i:"heart"}
+var P2T={fajr:"guidance",dhuhr:"rizq",asr:"family",maghrib:"health",isha:"ummah",all:"other",accepted:"other",duha:"rizq",tahajjud:"forgive",jawami:"other",fav:"other"};
+function migrateTopics(){
+  if(S.topics1)return;
+  S.duas.forEach(function(d){if(!d.t){var lib=d.lib&&DUA_LIB.filter(function(c){return c.items.some(function(i){return i.id===d.lib})})[0];d.t=lib?lib.c:(P2T[d.p]||"other")}if(d.fav===undefined)d.fav=true});
+  S.topics1=1;
+}
+function favs(){return S.duas.filter(function(d){return d.fav})}
+/* after each prayer, at istijaba times and in the favorites list: your ♡ duas */
+function duasFor(k){if(PICON[k]||k==="accepted"||k==="fav")return favs();return []}
+var duaSeg="mine",topicF="all",discT="disc";
+function heartIc(on,s){return on?'<svg class="ic" width="'+(s||16)+'" height="'+(s||16)+'" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 12.6 12 20l-7.5-7.4a4.8 4.8 0 0 1 7.5-6 4.8 4.8 0 0 1 7.5 6z" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>':ic("heart",s||16)}
+function heartBtn(d){return '<button class="mini fav'+(d.fav?" on":"")+'" data-hf="'+d.id+'" aria-label="Favorite">'+heartIc(d.fav)+'</button>'}
+function bindHearts(){app.querySelectorAll("[data-hf]").forEach(function(b){b.onclick=function(e){e.stopPropagation();mark();var d=S.duas.filter(function(x){return x.id===b.dataset.hf})[0];if(!d)return;d.fav=!d.fav;save();resched();toast(d.fav?L("Added to your favorites"):L("Removed from favorites"));var y=window.scrollY;render();window.scrollTo(0,y)}})}
+function renderDuas(){
+  var nf=favs().length;
+  var h=hdr(L("Your collection"),L("Duas"),L("{n} duas · {f} favorites",{n:S.duas.length,f:nf}),'');
+  h+='<div class="seg"><button data-ds="mine" class="'+(duaSeg==="mine"?"on":"")+'">'+L("My duas")+'</button><button data-ds="disc" class="'+(duaSeg==="disc"?"on":"")+'">'+ic("sparkles",15)+L("Discover")+'</button></div>';
+  if(duaSeg==="mine"){
+    h+='<div class="hint" style="margin:-2px 0 10px">'+L("Your ♡ favorites are the duas you make after each prayer.")+'</div>';
+    var used=TOPICS.filter(function(t){return S.duas.some(function(d){return d.t===t.k})});
+    h+='<div class="chips-x"><button class="chip'+(topicF==="all"?" on":"")+'" data-tf="all">'+L("All")+'</button><button class="chip'+(topicF==="fav"?" on":"")+'" data-tf="fav">'+ic("heart",15)+L("Favorites")+' · '+nf+'</button>'+
+      used.map(function(t){return '<button class="chip'+(topicF===t.k?" on":"")+'" data-tf="'+t.k+'">'+ic(t.i,15)+esc(topicLabel(t.k))+'</button>'}).join("")+'</div>';
+    var groups=topicF==="all"||topicF==="fav"?used:used.filter(function(t){return t.k===topicF});
+    var shown=0;
+    groups.forEach(function(t){
+      var list=S.duas.filter(function(d){return d.t===t.k&&(topicF!=="fav"||d.fav)});if(!list.length)return;
+      h+='<div class="sec">'+ic(t.i,15)+esc(topicLabel(t.k))+'<span class="r">'+list.length+'</span></div>';
+      list.forEach(function(d){shown++;var nt=noteOf(d);
+        h+='<div class="dk tap" data-e="'+d.id+'"><div class="duarow"><div class="body"><div class="duatxt'+(isAr(d.text)?" ar":"")+'" dir="auto">'+esc(d.text)+'</div>'+(nt&&S.settings.tr?'<div class="duanote" dir="auto">'+esc(nt)+'</div>':'')+'</div>'+heartBtn(d)+'</div></div>'});
+    });
+    if(!shown)h+='<div class="empty"><div class="ico">'+ic(topicF==="fav"?"heart":"book",24)+'</div>'+(topicF==="fav"?L("Tap ♡ on a dua to make it after each prayer."):L("Your duas will live here. Tap + to add your first one."))+'</div>';
+
+  }else{
+    h+='<div class="chips-x"><button class="chip'+(discT==="disc"?" on":"")+'" data-dt="disc">'+ic("sparkles",15)+L("Selection")+'</button>'+DUA_LIB.map(function(c){return '<button class="chip'+(discT===c.c?" on":"")+'" data-dt="'+c.c+'">'+ic(c.i,15)+esc(catLabel(c,LANG))+'</button>'}).join("")+'</div>';
+    h+='<div class="hint" style="margin:-2px 0 10px">'+L("♡ adds it to your favorites · + adds it to your duas")+'</div>';
+    var items=discT==="disc"?DISCOVER.map(function(x){return {key:"d:"+x.id,ar:x.ar,m:discMeaning(x),src:x.src,t:"other",disc:x.id}})
+      :DUA_LIB.filter(function(c){return c.c===discT})[0].items.map(function(it){return {key:"l:"+it.id,ar:it.ar,m:libMeaning(it,LANG),src:it.r,t:discT,lib:it.id}});
+    items.forEach(function(x){var have=S.duas.filter(function(d){return (x.disc&&d.disc===x.disc)||(x.lib&&d.lib===x.lib)})[0];
+      h+='<div class="dk"><div class="arx long">'+x.ar+'</div>'+(x.m&&S.settings.tr?'<div class="tr">'+esc(x.m)+'</div>':'')+
+        '<div class="meta">'+(x.src?'<span class="tag">'+esc(srcT(x.src))+'</span>':'')+'<button class="mini fav'+(have&&have.fav?" on":"")+'" data-xf="'+x.key+'" style="margin-inline-start:auto" aria-label="Favorite">'+heartIc(have&&have.fav)+'</button>'+
+        '<button class="mini'+(have?" on2":"")+'" data-xa="'+x.key+'" aria-label="Add">'+ic(have?"check":"plus",16,have?2.4:1.6)+'</button></div></div>'});
+    if(discT==="disc")h+='<button class="btn soft" id="favAll" style="margin-top:6px">'+ic("heart",18)+L("Add all to my favorites")+'</button>';
+    var map={};items.forEach(function(x){map[x.key]=x});
+    setTimeout(function(){
+      function get(key){return S.duas.filter(function(d){var x=map[key];return (x.disc&&d.disc===x.disc)||(x.lib&&d.lib===x.lib)})[0]}
+      function add(key,fav){var x=map[key],d=get(key);if(!d){d={id:uid(),text:x.ar,note:"",t:x.t,fav:!!fav};if(x.disc)d.disc=x.disc;if(x.lib){d.lib=x.lib;d.note=libItem(x.lib).en+" ("+libItem(x.lib).r+")"}S.duas.push(d)}else if(fav)d.fav=true;return d}
+      app.querySelectorAll("[data-xf]").forEach(function(b){b.onclick=function(){mark();var d=get(b.dataset.xf);if(d&&d.fav){d.fav=false;toast(L("Removed from favorites"))}else{add(b.dataset.xf,true);toast(L("Added to your favorites"))}save();resched();var y=window.scrollY;render();window.scrollTo(0,y)}});
+      app.querySelectorAll("[data-xa]").forEach(function(b){b.onclick=function(){if(get(b.dataset.xa)){toast(L("Already in your duas"));return}mark();add(b.dataset.xa,false);save();toast(L("Dua added"));var y=window.scrollY;render();window.scrollTo(0,y)}});
+      var fa=document.getElementById("favAll");if(fa)fa.onclick=function(){items.forEach(function(x){add(x.key,true)});save();resched();toast(L("Added to your favorites"));var y=window.scrollY;render();window.scrollTo(0,y)};
+    },0);
+  }
+  app.innerHTML=h;
+  showFab(function(){editDua(null,topicF!=="all"&&topicF!=="fav"?topicF:null)},L("Add a dua"));
+  app.querySelectorAll("[data-ds]").forEach(function(b){b.onclick=function(){duaSeg=b.dataset.ds;render();window.scrollTo(0,0)}});
+  app.querySelectorAll("[data-tf]").forEach(function(b){b.onclick=function(){topicF=b.dataset.tf;var y=window.scrollY;render();window.scrollTo(0,y)}});
+  app.querySelectorAll("[data-dt]").forEach(function(b){b.onclick=function(){discT=b.dataset.dt;render()}});
+  app.querySelectorAll("[data-e]").forEach(function(b){b.onclick=function(e){if(e.target.closest("[data-hf]"))return;editDua(b.dataset.e)}});
+  bindHearts();
+  var on=app.querySelector(".chips-x .chip.on");if(on&&on.scrollIntoView)on.scrollIntoView({inline:"center",block:"nearest"});
+}
+function renderDiscover(){duaSeg="disc";view.screen=null;view.tab="duas";render()}
+function editDua(id,k,pre){
+  var d=id?S.duas.filter(function(x){return x.id===id})[0]:{text:pre?pre.text:"",note:"",t:(TOPICS.some(function(t){return t.k===k})?k:"other"),fav:true};
+  var sel=d.t||"other",fav=d.fav!==false,multi=false;
+  var chips=TOPICS.map(function(t){return '<button class="chip'+(sel===t.k?" on":"")+'" data-k="'+t.k+'">'+ic(t.i,15)+esc(topicLabel(t.k))+'</button>'}).join("");
+  var acts=[{label:L("Cancel")},{label:L("Save"),cls:"pri",fn:function(ov){
+    var t=ov.querySelector("#dT").value.trim();if(!t){ov.querySelector("#dT").focus();return false}
+    var n=ov.querySelector("#dN").value.trim(),cnt=1;
+    if(id){if(n!==noteOf(d)){d.note=n;delete d.lib}d.text=t;d.t=sel;d.fav=fav}
+    else if(multi){var lines=t.split(/\n+/).map(function(x){return x.replace(/^\s*(?:[-•*·]|\d+[.)-])\s*/,"").trim()}).filter(Boolean);
+      cnt=lines.length;lines.forEach(function(x){S.duas.push({id:uid(),text:x,note:"",t:sel,fav:fav})})}
+    else{var nd={id:uid(),text:t,note:n,t:sel,fav:fav};if(pre&&pre.disc&&t===pre.text)nd.disc=pre.disc;S.duas.push(nd)}
+    save();resched();toast(id?L("Dua updated"):L(cnt>1?"{n} duas added":"Dua added",{n:cnt}));render();
+  }}];
+  if(id)acts.unshift({label:L("Delete"),cls:"del",fn:function(){
+    setTimeout(function(){confirmBox(L("Delete this dua?"),L("It will be removed from your wird."),L("Delete"),function(){
+      mark();S.duas=S.duas.filter(function(x){return x.id!==id});save();resched();toast(L("Dua deleted"));render()})},50);
+  }});
+  dialog({title:id?L("Edit dua"):L("New dua"),
+    body:(id?'':'<div class="seg" style="position:static;box-shadow:none"><button class="on" data-m="one">'+ic("edit",15)+L("Write")+'</button><button data-m="list">'+ic("list",15)+L("List")+'</button></div>')+
+      '<label id="dTl">'+L("Your dua · any language")+'</label><textarea id="dT" dir="auto" placeholder="اللَّهُمَّ… / '+L("O Allah…")+'">'+esc(d.text)+'</textarea>'+
+      '<div id="dNw"><label>'+L("Meaning or note · optional")+'</label><input id="dN" dir="auto" placeholder="'+L("e.g. for my mother's health")+'" value="'+esc(id?noteOf(d):"")+'"></div>'+
+      '<button class="row" id="fvT" type="button" style="margin-top:14px"><div class="ico" style="color:#C2554A">'+ic("heart",18)+'</div><div class="t">'+L("Favorite")+'<small>'+L("Make it after each prayer")+'</small></div><div class="sw'+(fav?" on":"")+'"></div></button>'+
+      '<label>'+L("Topic")+'</label><div class="chips" id="chips">'+chips+'</div>',
+    actions:acts,
+    onOpen:function(ov){
+      ov.querySelectorAll("#chips .chip").forEach(function(c){c.onclick=function(){sel=c.dataset.k;ov.querySelectorAll("#chips .chip").forEach(function(x){x.classList.toggle("on",x===c)})}});
+      ov.querySelector("#fvT").onclick=function(){fav=!fav;ov.querySelector("#fvT .sw").classList.toggle("on",fav)};
+      ov.querySelectorAll("[data-m]").forEach(function(c){c.onclick=function(){multi=c.dataset.m==="list";
+        ov.querySelectorAll("[data-m]").forEach(function(x){x.classList.toggle("on",x===c)});
+        ov.querySelector("#dTl").textContent=multi?L("Your list · one dua per line"):L("Your dua · any language");
+        ov.querySelector("#dT").style.minHeight=multi?"220px":"";ov.querySelector("#dNw").style.display=multi?"none":""}});
+      if(!id)setTimeout(function(){ov.querySelector("#dT").focus()},250);
+    }});
+}
+/* ---------- the main card (compact) ---------- */
+function heroHtml(next,nowMode,PS,c,arch){
+  var arc='<svg class="arch" viewBox="0 0 200 230" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 230V110C20 55 60 20 100 5c40 15 80 50 80 105v120"/><path d="M45 230V118c0-40 28-68 55-80 27 12 55 40 55 80v112"/></svg>';
+  function ringSvg(p){var r=27,C=2*Math.PI*r;return '<svg class="rg" width="60" height="60" viewBox="0 0 60 60"><circle class="bg" cx="30" cy="30" r="'+r+'" fill="none" stroke-width="3.5"/><circle class="fg" cx="30" cy="30" r="'+r+'" fill="none" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="'+C+'" stroke-dashoffset="'+(C*(1-p))+'" transform="rotate(-90 30 30)"/></svg>'}
+  if(!next){
+    var all=c>=5;
+    return '<div class="hero3">'+arc+'<div class="hrow"><div class="hring">'+ringSvg(c/5)+ic(all?"check":"sunrise",22,all?2.4:1.6)+'</div><div class="hmain"><div class="hk">'+L("Today")+'</div><div class="hname">'+(all?(LANG==="ar"?"ما شاء الله":"Masha'Allah"):L("{c} of 5 done",{c:c}))+'</div><div class="hmini">'+(all?L("All five are complete. May Allah accept it."):L("Tomorrow, Fajr at {t}",{t:hm(adhanOf(new Date(Date.now()+864e5)).fajr)}))+'</div></div></div></div>';
+  }
+  var LG=plog(next.k),ad=adhkarFor(next.k),sm=smFor(next.k),fv=favs();
+  function cd(list){return list.filter(function(a){return (LG.a[a.id]||0)>=a.n}).length}
+  var steps=[];
+  steps.push({l:L("My favorite duas"),d:fv.filter(function(x){return LG.d[x.id]}).length,n:fv.length});
+  var tot=0,dn=0;steps.forEach(function(s){tot+=s.n;dn+=Math.min(s.d,s.n)});
+  var now=new Date(),nx=null;PRAYERS.forEach(function(p){if(!nx&&PS.A[p.k]>now)nx=p});
+  var nxT=nx?PS.A[nx.k]:adhanOf(new Date(Date.now()+864e5)).fajr,mins=Math.max(0,Math.round((nxT-now)/60000));
+  var inT=mins>=60?L("{h} h {m}",{h:Math.floor(mins/60),m:("0"+mins%60).slice(-2)}):L("{m} min",{m:mins});
+  var mini=nowMode?L("{p} in {t}",{p:pName(nx?nx.k:"fajr"),t:inT}):L("in {t}",{t:inT});
+  return '<div class="hero3" data-p="'+next.k+'">'+arc+
+    '<div class="hrow"><div class="hring">'+ringSvg(tot?dn/tot:0)+ic(PICON[next.k],24)+'</div>'+
+    '<div class="hmain"><div class="hk">'+(nowMode?'<i class="pulse"></i>'+L("Now"):L("Next"))+' · '+hm(PS.A[next.k])+'</div>'+
+    '<div class="hname">'+(LANG==="ar"?next.ar:next.en+'<span class="ar">'+next.ar+'</span>')+'</div><div class="hmini">'+mini+' · '+L("{c} of 5 done",{c:c})+'</div></div>'+
+    '<button class="hgo" data-p="'+next.k+'" aria-label="'+L(dn?"Continue":"Begin")+'">'+ic("chevR",24,2.2)+'</button></div>'+
+    '<div class="hbar">'+steps.map(function(s){var p=s.n?Math.min(1,s.d/s.n):0;return '<div class="hseg"><i><u style="width:'+Math.round(p*100)+'%"></u></i><span>'+esc(s.l)+'<b>'+(s.n&&s.d>=s.n?'✓':s.d+'/'+s.n)+'</b></span></div>'}).join("")+'</div></div>';
+}
+
+/* ---------- Dua only (no adhkar) + Undo ---------- */
+function adhkarFor(){return []}
+function smFor(){return []}
+["sabah","masaa","nawm"].forEach(function(k){var i=REM_KEYS.indexOf(k);if(i>=0)REM_KEYS.splice(i,1);i=REM_DAILY.indexOf(k);if(i>=0)REM_DAILY.splice(i,1)});
+(function(){var F={"Undo":"Annuler","Dua deleted":"Dua supprimée","Removed from your list":"Retiré de ta liste","Checks cleared":"Cases décochées","Sunnah duas":"Duas de la sunna","Unchecked":"Décoché","Marked as not done":"Marquée comme non faite","Done":"Fait","Uncheck all":"Tout décocher","Light buzz when you check a dua":"Légère vibration quand tu coches une dua"},
+  A={"Undo":"تراجع","Dua deleted":"حُذف الدعاء","Removed from your list":"حُذف من قائمتك","Checks cleared":"أُلغي التحديد","Sunnah duas":"أدعية من السنة","Unchecked":"أُلغي التحديد","Marked as not done":"لم تُنجز بعد","Done":"تم","Uncheck all":"إلغاء تحديد الكل","Light buzz when you check a dua":"اهتزاز خفيف عند تحديد دعاء"};
+  for(var k in F){FR_UI[k]=F[k];AR_UI[k]=A[k]}})();
+
+var _snap=null,_snapAfter=null;
+function mark(after){_snap=JSON.stringify(S);_snapAfter=after||null;setTimeout(function(){_snap=null;_snapAfter=null},0)}
+function toast(msg){
+  document.querySelectorAll(".toast").forEach(function(x){x.remove()});
+  var t=document.createElement("div");t.className="toast";
+  if(_snap){
+    var sn=_snap,af=_snapAfter;_snap=null;_snapAfter=null;t.classList.add("ut");
+    t.innerHTML='<span></span><button type="button">'+ic("reset",15,2)+L("Undo")+'</button>';t.firstChild.textContent=msg;
+    t.querySelector("button").onclick=function(){t.remove();S=JSON.parse(sn);save();try{resched()}catch(e){}vib(15);var y=window.scrollY;if(af)af();else render();window.scrollTo(0,y)};
+    document.body.appendChild(t);setTimeout(function(){t.remove()},5000);return;
+  }
+  t.textContent=msg;document.body.appendChild(t);setTimeout(function(){t.remove()},1900);
+}
+
+function renderPrayer(){
+  var sc=view.screen,p=PRAYERS.filter(function(x){return x.k===sc.k})[0],LG=plog(p.k),pr=progress(p.k);
+  var du=duasFor(p.k),duDone=du.filter(function(d){return LG.d[d.id]}).length;
+  function reopen(){if(view.screen&&view.screen.type==="prayer"&&view.screen.k===p.k)render();else go({name:"prayer",k:p.k,tab:"duas"})}
+  var h=backHdr(pName(p.k),LANG==="ar"?"":p.ar,ic("clock",15)+hm(adhanOf(new Date())[p.k])+(pr.done?' · '+L("completed"):''));
+  h+='<div class="tbox"><div class="ico" style="color:#C2554A">'+ic("heart",22)+'</div><div class="t"><b>'+L("My favorite duas")+(du.length?' · '+duDone+'/'+du.length:'')+'</b><span>'+L("Tap each one once you have said it.")+'</span></div></div>';
+  if(!du.length)h+='<div class="empty"><div class="ico">'+ic("heart",24)+'</div>'+L("Tap ♡ on a dua to make it after each prayer.")+'</div>';
+  du.forEach(function(d){h+=duaCard(d,LG)});
+  if(duDone&&!pr.done)h+='<button class="btn ghost" id="rstD" style="margin-top:6px">'+ic("reset",18)+L("Uncheck all")+'</button>';
+  h+='<button class="btn ghost" id="addD" style="margin-top:6px">'+ic("book",18)+L("Choose my favorites")+'</button>';
+  var pp=peopleFor(p.k);
+  if(pp.length){h+='<div class="sec">'+ic("users",15)+L("Pray for them after {p}",{p:pName(p.k)})+'</div>';pp.forEach(function(x){h+=personCard(x,false)})}
+  app.innerHTML=h;
+  setFooter(pr.done?'<button class="btn soft" id="fin">'+ic("reset",18)+L("Mark as not done")+'</button>':'<button class="btn" id="fin">'+ic("check",18,2.2)+L("Finish {p}",{p:pName(p.k)})+'</button>');
+  document.getElementById("back").onclick=back;
+  function leaveLater(){setTimeout(function(){if(plog(p.k).done&&view.screen&&view.screen.type==="prayer"&&view.screen.k===p.k)back()},1100)}
+  document.getElementById("fin").onclick=function(){
+    mark(reopen);LG.done=LG.done?0:1;save();
+    if(LG.done){vib([30,60,30]);var c=dayCount(dkey());if(c>=5)celebrate();toast(c>=5?L("All five done today. Streak: {s}",{s:streak()}):L("Taqabbal Allah")+" · "+c+"/5");leaveLater()}
+    else{toast(L("Marked as not done"));render()}
+  };
+  function autoFinish(){
+    if(!LG.done&&progress(p.k).pct>=1){LG.done=1;save();vib([30,60,30]);var c=dayCount(dkey());
+      if(c>=5)celebrate();toast(c>=5?L("All five done today. Streak: {s}",{s:streak()}):L("{p} complete · Taqabbal Allah",{p:pName(p.k)}));leaveLater()}
+  }
+  var rb=document.getElementById("rstD");if(rb)rb.onclick=function(){mark(reopen);LG.d={};save();toast(L("Checks cleared"));render()};
+  document.getElementById("addD").onclick=function(){topicF="fav";duaSeg=favs().length?"mine":"disc";go({name:"duas"})};
+  app.querySelectorAll("[data-c]").forEach(function(b){b.onclick=function(){var id=b.dataset.c;mark(reopen);LG.d[id]=LG.d[id]?0:1;save();vib(15);if(LG.d[id])autoFinish();if(!LG.done){toast(LG.d[id]?L("Done"):L("Unchecked"));render()}else if(!LG.d[id])render()}});
+  app.querySelectorAll("[data-e]").forEach(function(b){b.onclick=function(){editDua(b.dataset.e)}});
+  bindPeople();
+}
+
 /* ---------- boot ---------- */
 load();
 if(!S.settings.lang){var nl=(navigator.language||"en").toLowerCase();S.settings.lang=nl.indexOf("fr")===0?"fr":nl.indexOf("ar")===0?"ar":"en"}
-addUserList();
+addUserList();addDefPeople();migrateTopics();
 if(!S.pt)S.pt=JSON.parse(JSON.stringify(PT_DEF));
 LANG=S.settings.lang;
 PRAYERS.forEach(function(p){var t=S.themes[p.k];if(t&&!IC[t.i])t.i=EMOJI_ICON[t.i]||DEF_THEMES[p.k].i});
