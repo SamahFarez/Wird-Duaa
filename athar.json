@@ -6,7 +6,7 @@
   "icon": "athar-icon.png",
   "c1": "#4E6B57",
   "c2": "#B0825A",
-  "version": "1.2",
+  "version": "1.2.1",
   "tagline": {
     "en": "Your daily duas after each prayer",
     "fr": "Tes duas quotidiennes après chaque prière",
@@ -19,16 +19,19 @@
   },
   "changes": {
     "en": [
+      "Ask for dua requests through any app (Share)",
       "Duas only: favorites with ♥, sorted by topic",
       "Undo after every tap, and Uncheck all",
       "New home screen, livelier colors, prayers for Palestine and Sudan"
     ],
     "fr": [
+      "Demande des duas via l'app de ton choix (Partager)",
       "Que des duas : favorites avec ♥, classées par thème",
       "Annuler après chaque appui, et Tout décocher",
       "Nouvel accueil, couleurs plus vives, duas pour la Palestine et le Soudan"
     ],
     "ar": [
+      "اطلب أدعية أحبتك عبر أي تطبيق (مشاركة)",
       "أدعية فقط: المفضلة بـ ♥ مرتّبة حسب الموضوع",
       "تراجع بعد كل لمسة، وإلغاء تحديد الكل",
       "واجهة جديدة وألوان أزهى، ودعاء لفلسطين والسودان"
